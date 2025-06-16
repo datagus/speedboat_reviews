@@ -1,0 +1,1397 @@
+Citation: Cabanillas-Carbonell, M.;
+Pérez-Martínez, J.; Zapata-Paulini, J.
+Contributions of the 5G Network
+with Respect to Poverty (SDG1),
+Systematic Literature Review.
+Sustainability 2023 ,15, 11301. https://
+doi.org/10.3390/su151411301
+Academic Editor: Claudio Sassanelli
+Received: 12 June 2023
+Revised: 11 July 2023
+Accepted: 13 July 2023
+Published: 20 July 2023
+Copyright: © 2023 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+sustainability
+Review
+Contributions of the 5G Network with Respect to Poverty
+(SDG1), Systematic Literature Review
+Michael Cabanillas-Carbonell1, Jorge P érez-Mart ínez1
+and Joselyn Zapata-Paulini2,*
+1Escuela T écnica Superior de Ingenieros de Telecomunicaci ón, Universidad Polit écnica de Madrid,
+28040 Madrid, Spain; ma.cabanillas@alumnos.upm.es (M.C.-C.); jorge.perez.martinez@upm.es (J.P .-M.)
+2Escuela de Posgrado, Universidad Continental, Lima 15311, Peru
+*Correspondence: 70994337@continental.edu.pe
+Abstract: Poverty is one of the biggest problems in the world caused by the lack of resources
+necessary to meet the basic needs of human survival. Ending global poverty is one of the main tasks
+of large organizations around the world, as well as the United Nations has established 17 Sustainable
+Development Goals (SDGs), the ﬁrst goal being the “eradication of poverty”. On the other hand, 5G
+technology has been considered one of the most important revolutions in the digital era and has been
+highlighted for its ability to improve people’s quality of life. As this technology expands around the
+world, it is important to understand how it could contribute to poverty reduction, a major global
+challenge. To carry out this literature review work, various sources of information were used, with a
+total of 329 articles from which 49 relevant articles were obtained. It was identiﬁed that the sectors
+with the greatest contribution to poverty reduction are Government, Society, and Agriculture. It was
+also found that the most relevant 5G technology that inﬂuences poverty reduction on a larger scale is
+the Internet of Things and Artiﬁcial Intelligence. Being applied mainly in precision agriculture and
+Smart Cities. This review provides a reference point for the analysis of the use of 5G technologies
+in different sectors, with the aim of promoting equality and economic inclusion in rural areas and
+future research on the various factors that affect poverty reduction.
+Keywords: 5G; poverty; technology; hunger; sustainability
+1. Introduction
+Poverty is one of the major problems worldwide, which is caused by the lack of
+resources necessary to satisfy the basic survival needs of human beings [ 1]. According to
+the United Nations [ 2], poverty is more than a problem of lack of resources or income, it
+has become a human rights issue. Ending global poverty is one of the major goals of major
+organizations around the world, such as the UN, which has set 17 Sustainable Development
+Goals (SDGs) [3].
+The goal “End Poverty” is positioned as the first of the 17 goals in the list, being named
+SDG1 [ 4]. Therefore, the goals set by global organizations have been gradually achieved to
+combat poverty over time. The World Bank in 2018 [ 5] indicated that poverty levels have made
+steady progress; however, they have been decreasing at a slower pace, and the figure before the
+pandemic was that the number of people living in poverty decreased by as much as 10%.
+Over the last few years, poverty levels have been steadily declining in the region [ 6];
+however, the arrival of the COVID-19 pandemic provoked a worldwide economic crisis,
+which has caused great irreversible damage to the entire population [ 7], even interrupted
+and damaged the progress achieved by the SDGs, with SDG1 being one of the most affected,
+as the world economy suffered the worst recession in the last 90 years, with people in the
+most vulnerable sectors being the hardest hit [ 8]. The World Bank [ 9] indicated that poverty
+levels increased disproportionately over the last 20 years.
+According to the investigation of [ 10], as a result of the pandemic, the most affected
+countries in the world have been the developing countries in regions such as the Caribbean
+Sustainability 2023 ,15, 11301. https://doi.org/10.3390/su151411301 https://www.mdpi.com/journal/sustainability
+Sustainability 2023 ,15, 11301 2 of 25
+and Latin America, which have been among the worst affected, with a poverty level of
+13.6% for the entire population of the region.
+In 2020, the United Nations stated [ 11] that millions of people in Latin America and
+the Caribbean would fall into extreme poverty due to the impact of the pandemic, affecting
+food security and social welfare, which is why institutions such as the Food and Agriculture
+Organization of the United Nations (FAO) and the Economic Commission for Latin America
+and the Caribbean (ECLAC) have been working on it, seeking solutions that can counteract
+this damage and avoid a food crisis and reduce the levels of extreme poverty [12].
+The United Nations Development Program (UNDP) has decided to implement intel-
+ligent robots against epidemics in Kenya [ 13], using technology as a fundamental tool to
+combat and solve the damage caused by the pandemic. However, the existing digital divide
+had a greater impact in times of the pandemic [ 14] because this led to high unemployment,
+loss of job opportunities, and lack of accessibility to education and public services due to the
+lack of technological resources and Internet, which increased poverty rates [ 15]. As a result,
+UNDP began to implement technology-driven projects [ 16], promoting online learning,
+creating virtual learning spaces, creating work-from-home jobs, etc. The incorporation
+of mobile technologies has provided a number of economic, social, and environmental
+advantages [ 17], enabling the achievement of the 17 SDGs. This is why the implementation
+of measures with innovative approaches will allow progress in achieving the SDGs [18].
+The combination of various technological enablers (AI, 5G, IoT, Blockchain) makes
+up “smart connectivity” [ 19], which is considered the most impactful technology to help
+achieve the SDGs [ 20]. Mobile technologies make a major contribution to SDG1 [ 21]
+because they provide humanitarian assistance and boost sustainable economic growth, as
+well as enable the expansion of businesses and thus produce more jobs [ 22]. Among these
+technologies is the 5G network, which plays a key role in global sustainability [23].
+5G technology refers to the ﬁfth generation of wireless mobile networks, which rep-
+resents a signiﬁcant advance compared to previous generations (2G, 3G, and 4G). It is
+characterized by offering much faster connection speeds, higher capacity, lower latency,
+and the ability to connect a large number of devices simultaneously [24].
+5G technology will have the capacity to create social value in eleven SDGs [ 25]. Accord-
+ing to the article [ 26], the 5G network will make a major contribution to the achievement
+of SDG1 by 2035, as it will provide greater Internet connectivity, generating an economic
+output of USD 3.6 trillion and creating 22.3 million jobs [ 27]. The enhanced capacity of
+5G enables the connection of a large number of devices simultaneously, which is essential
+for the development of the Internet of Things (IoT) [ 28]. With 5G, billions of devices are
+expected to be connected, enabling the automation and interconnection of various sectors,
+such as industry, agriculture, healthcare, and the Smart City [29].
+This research focuses on analyzing the impact of the use of 5G network-based technolo-
+gies and their contribution to poverty alleviation, in order to promote equality and generate
+sustainable jobs. This review aims to highlight the importance of using 5G network-based
+technologies to combat poverty by improving access to basic services, boosting economic
+development [ 30], fostering digital inclusion, and improving efﬁciency in key sectors. By
+providing disadvantaged communities with the necessary tools and opportunities, 5G
+network-based technologies have the potential to transform lives and contribute to poverty
+reduction around the world.
+The study consists of ﬁve parts. Section 1 corresponds to the introduction, which
+contains background information and the importance of the study. Section 2 provides an
+overview of the literature review, which includes previous and related studies on the im-
+pact of 5G technology on poverty alleviation. Section 3 contains the research methodology,
+which contains the scope of the study, the use of bibliometric tools, and the process of data
+collection and analysis. Section 4 shows the results corresponding to the bibliometric analy-
+sis, which allows answering the research questions, and ﬁnally, Section 5 shows the ﬁndings
+and discussion of how 5G network-based technology applications reduce/contribute to
+Sustainability 2023 ,15, 11301 3 of 25
+poverty, and Section 6 provides the conclusion of the study along with main ﬁndings and
+leads to future research.
+2. Literature Review
+2.1. Previous Deﬁnitions
+According to the United Nations World Economic Situation and Prospect (WESP),
+countries worldwide are divided into three categories based on their economy: developed
+economies, economies in transition, and developing economies [ 31]. Most countries in
+Europe, North America, and Australia are classiﬁed as developed countries, while countries
+in Africa, Asia, and Latin America are considered developing or transition countries or
+“global south”. While countries in the global north are leaders in the development of
+technology and have high standards of living.
+Current evidence shows that technology can play an important role in achieving many
+Sustainable Development Goals, and its proper application can help close the gap between
+countries in the North and South as well as the impact on national agricultural markets [ 32,33].
+2.2. Previous Studies on Poverty Reduction and Access to 5G Technology
+The relationship between 5G technology and poverty reduction has been the sub-
+ject of debate and discussion in the academic literature and in reports by international
+organizations. Some relevant background and previous deﬁnitions are presented below.
+The United Nations Economic Commission for Africa (UNECA) report on the digital
+revolution in Africa [ 34] highlights the potential of 5G technology to boost digital inclusion
+and reduce the digital divide between countries and regions. It also notes that 5G technol-
+ogy can have a signiﬁcant impact on sectors such as agriculture, health, and education,
+which can contribute to reducing poverty and inequality in Africa.
+A study conducted by the World Bank on the impact of 5G technology on development [ 35]
+concludes that 5G technology can be an engine of economic growth and social development
+and can help improve the quality of life of people, including the poorest communities.
+The article [ 36] analyzes the role of 5G technology in reducing poverty and inequality
+in Latin America. It highlights that 5G technology can contribute to job creation and
+economic development in rural and remote areas, which can improve people’s quality of
+life and reduce poverty.
+In general, it is recognized that 5G technology has the potential to contribute to the
+reduction of poverty and inequality around the world, especially in the most marginalized
+regions with the least access to digital technologies. However, it is also emphasized that the
+adoption of 5G technology must be accompanied by appropriate policies and strategies to
+ensure its accessibility and benefits for all people, including the poorest and most vulnerable.
+2.3. Asymmetric Advances of the Technological Frontier (Digital Divide)
+The digital divide, also defined as the inequality in access to technology and the ability
+to use it [ 37], has become an increasingly important issue in the global development agenda.
+This gap can have multiple negative consequences, such as social exclusion, discrimination,
+and limited access to educational, employment, and personal development opportunities. The
+following is a general and specific overview of the digital divide and technological advances.
+Overview: According to the Individuals Using the Internet (ITU) report [ 38], globally,
+66% of the world’s population uses the Internet, equivalent to around 5.3 billion people (see
+Figure 1). However, signiﬁcant inequalities still persist in terms of Internet access, especially
+in less developed countries and rural areas. According to ECLAC, Internet access in Latin
+America has increased signiﬁcantly in recent years [ 39], but there are still signiﬁcant digital
+divides in terms of access to and use of information and communication technologies
+(ICTs). In developed countries, such as the United States, Internet access is relatively
+high, but there are still signiﬁcant inequalities in terms of access to high-speed broadband,
+especially in rural areas. According to the Federal Communications Commission of the
+Sustainability 2023 ,15, 11301 4 of 25
+United States [ 40], in 2020, 80% of the population had access to high-speed broadband, but
+only 46% of rural areas had this service.
+Sustainability 2023 , 15, x FOR PEER REVIEW  4 of 27  
+ (see Figure 1) . However, significant inequalities still persist in terms of Internet access, 
+especially in less developed countries and rural areas. According to ECLAC, Internet ac-
+cess in Latin America has increased significantly in recent years [39], but there are stil l 
+significant digital divides in terms of access to and use of information and communication 
+technologies (ICTs). In developed countries, such as the United States, Internet access is 
+relatively high, but there are still significant inequalities in terms o f access to high -speed 
+broadband, especially in rural areas. According to the Federal Communications Commis-
+sion of the United States [40], in 2020, 80% of the population had access to high -speed 
+broadband, but only 46% of rural areas had this service.  
+ 
+Figure 1. Individuals using the Internet [38].  
+Specific overview: The COVID -19 pandemic has accentuated existing digital divides, 
+especially in terms of access to online education and virtual health care. According to 
+UNESCO [41], during school closures due to the pandemic, around 60% of students 
+worldwide did not have access to online education. 5G technology is seen as a potential 
+solution to bridge the digital divide and improve access to ICT in rural areas and less 
+developed countries [42,43]. According t o the GSMA, the global association of mobile op-
+erators, 5G technology could reach more than one billion people in rural areas and achieve 
+the goal of connecting all the world’s citizens [44]. The report also highlights that the de-
+ployment of 5G networks in  rural areas can improve the quality of life for residents and 
+help drive economic growth. 5G technology is expected to offer opportunities for a wide 
+range of applications, including smart agriculture, remote healthcare [45,46] , and online 
+education [47,4 8]. However, the report also notes that there are significant challenges to 
+the deployment of 5G networks in rural areas, including the lack of network infrastructure 
+and the scarcity of radio spectrum.  
+In this context, various initiatives have been developed to bridge the digital divide 
+and promote access to and use of ICTs worldwide. These initiatives include public poli-
+cies, education and training programs, partnerships between companies and social org an-
+izations, and the development of technologies and applications tailored to the needs of 
+Figure 1. Individuals using the Internet [38].
+Speciﬁc overview: The COVID-19 pandemic has accentuated existing digital divides,
+especially in terms of access to online education and virtual health care. According to
+UNESCO [ 41], during school closures due to the pandemic, around 60% of students
+worldwide did not have access to online education. 5G technology is seen as a potential
+solution to bridge the digital divide and improve access to ICT in rural areas and less
+developed countries [ 42,43]. According to the GSMA, the global association of mobile
+operators, 5G technology could reach more than one billion people in rural areas and
+achieve the goal of connecting all the world’s citizens [ 44]. The report also highlights
+that the deployment of 5G networks in rural areas can improve the quality of life for
+residents and help drive economic growth. 5G technology is expected to offer opportunities
+for a wide range of applications, including smart agriculture, remote healthcare [ 45,46],
+and online education [ 47,48]. However, the report also notes that there are signiﬁcant
+challenges to the deployment of 5G networks in rural areas, including the lack of network
+infrastructure and the scarcity of radio spectrum.
+In this context, various initiatives have been developed to bridge the digital divide and
+promote access to and use of ICTs worldwide. These initiatives include public policies, ed-
+ucation and training programs, partnerships between companies and social organizations,
+and the development of technologies and applications tailored to the needs of vulnerable
+and marginalized groups. The technological advances that are contributing to the reduction
+of the digital divide are the following:
+(a) High-speed Internet access [ 38], according to data from the International Telecom-
+munication Union (ITU), in 2020, around 51% of the world’s population had access
+to high-speed Internet, a signiﬁcant increase over previous years. However, the
+availability of and access to high-speed Internet varies by region, country, and social
+group [49]. According to ITU data, in 2020, high-speed Internet access was higher in
+high-income countries (82.2% of the population) than in low-income countries (19.9%
+of the population).
+Sustainability 2023 ,15, 11301 5 of 25
+(b) Mobile connectivity has become a key element for access to the Internet and digital
+services worldwide. According to data from the GSMA (global association of mobile
+operators) in 2020, the number of subscriptions to mobile services in the world
+reached 8000 million, equivalent to a penetration rate of 107% [ 44]. However, as with
+high-speed Internet access, mobile connectivity also presents inequalities in terms of
+access and quality of service. According to the GSMA, in 2020, 41% of the world’s
+population did not have access to mobile broadband services, and disparities were
+more pronounced in rural areas and low-income countries.
+(c) Artiﬁcial Intelligence (AI). In recent years, AI has undergone rapid development [ 50]
+and has generated great expectations in terms of its potential to improve the efﬁciency,
+quality, and accessibility of various services and applications. However, it also poses
+signiﬁcant challenges in terms of ethics [ 51], privacy [ 52], and safety [ 53], as well
+as in terms of possible impacts on employment and social inequalities [ 54,55]. To
+address these challenges and take advantage of the opportunities offered by AI,
+various initiatives and regulatory frameworks have been developed around the world.
+Among the main initiatives are the European Union’s Artiﬁcial Intelligence Strategy
+(AI Strategy) [ 56], the U.S. National Artiﬁcial Intelligence Plan [ 57], and the National
+Artiﬁcial Intelligence Development Plan of China [58].
+(d) Virtual and augmented reality. Virtual reality (VR) and augmented reality (AR) are
+technologies that make it possible to create immersive and enriched experiences for
+users [ 59]. VR involves creating a computer-generated virtual environment in which
+users can interact using devices such as VR goggles or headsets, while AR overlays
+digital information on top of the real world using devices such as smartphones or
+tablets [ 60]. These technologies have great potential for a wide variety of applications,
+including training and learning [ 61–64], entertainment [ 65,66], advertising [ 67] and
+marketing [ 68], simulation of dangerous situations [ 69], and aid in the treatment of
+diseases [ 70–73]. Currently, VR and AR are experiencing rapid growth and expan-
+sion [ 74], driven by the development of ever more advanced technologies and the
+popularity of video games [65,66] and mobile applications [75,76].
+(e) 5G technology. This technology is expected to have a signiﬁcant impact on a wide
+range of applications, from autonomous driving [ 77] to telemedicine [ 78–80] and
+industrial automation [ 81–83]. The 5G network uses advanced technologies, such as
+active array antennas, carrier aggregation technology, and advanced signal modula-
+tion techniques [ 84], to improve network efﬁciency and capacity. In addition, the 5G
+network also uses network virtualization techniques, allowing for greater ﬂexibility
+and customization in network design. Despite its potential, the implementation of
+the 5G network also poses signiﬁcant challenges, including the need to deploy new
+infrastructure, radio spectrum allocation, and regulatory challenges [ 85]. In addition,
+5G network adoption may also create digital inequalities in areas where network
+infrastructure is insufﬁcient or where network access costs are prohibitive.
+These technologies offer new possibilities for communication, access to information,
+services and opportunities, and can improve people’s quality of life and well-being in
+different areas, such as education, health, work, and leisure. However, it is important to
+note that access to and use of these technologies does not automatically guarantee the
+reduction of the digital divide, since there are multiple social, economic, and cultural factors
+that inﬂuence the ability of individuals and groups to take full advantage of them.
+2.4. Magnitude and Trends
+According to the World Bank, in 2020, approximately 9.2% of the world’s population
+lived on less than $1.90 a day [86], which is considered the extreme poverty line. In South
+Asia, extreme poverty affected 13.6% of the population, and in Sub-Saharan Africa, 41%
+of the population was living in extreme poverty in 2020. On the other hand, in Latin
+America [ 87], poverty affected 32.1% of the population in 2021, according to the Economic
+Commission for Latin America and the Caribbean (ECLAC). It is important to keep in mind
+Sustainability 2023 ,15, 11301 6 of 25
+that these ﬁgures are only a sample of poverty rates in different regions of the world and
+that there are multiple factors that inﬂuence the measurement and analysis of poverty [ 88].
+According to a report by the GSM Association (GSMA) in 2021, 5G technology is
+expected to have a faster adoption rate than any other previous mobile technology [ 89]. It
+is projected that by 2025, there will be more than 1.8 billion 5G connections worldwide. In
+terms of 5G technology deployment, China is the global leader with more than 1 million 5G
+base stations by the end of 2020, followed by South Korea, the United States, and Japan [ 90].
+Globally, 5G technology is expected to have a signiﬁcant impact on the economy and society
+at large [ 91]. According to a 2020 report from research ﬁrm IDC, 5G technology is expected
+to generate a global economic impact of $8 trillion by 2030.
+In summary, 5G technology is experiencing rapid adoption and deployment world-
+wide and is expected to have a signiﬁcant impact on the global economy and contribute to
+different sectors in order to reduce poverty.
+2.5. Research Purpose and Questions
+Based on the literature review, this study will analyze the impact of the use of 5G
+technologies on poverty reduction and the ways in which these technologies are integrated
+in different sectors to contribute directly and indirectly to poverty alleviation. The research
+questions are as follows:
+RQ1. Which sectors have the greatest impact on poverty reduction by making use of
+5G technology?
+RQ2. Which 5G network-based technologies contribute to poverty reduction?
+RQ3. What are the applications technologies based on 5G networks with the greatest
+contribution to poverty reduction?
+3. Methods
+This section describes in detail the search for articles that allow us to address studies
+on the contribution of the 5G network to poverty; the type of study is a systematic literature
+review. The literature found allows us to compare the results using the PRISMA method-
+ology [ 92] to select the relevant articles by means of the different inclusion and exclusion
+criteria, in order to carry out a better analysis of the results.
+Complementary sources have been used as part of the review process of the articles
+collected and focused on the proposed literature review topic. The results are shown in Table 1.
+Table 1. Classiﬁcation of sources.
+Database Source Number of Related Items Predominant Language
+Scopus 8 English
+IEEE Xplore 10 English
+ScienceDirect 15 English
+Dialnet 3 English
+EBSCO Host 7 English
+Others 6 English
+This section is structured as follows: (1) Type of study, (2) Search strategy, and (3) In-
+clusion and exclusion criteria.
+3.1. Type of Study
+In order to prepare this article, a systematic literature review (SLR) was conducted as a
+research strategy that allows access to relevant information and synthesis of literature [ 93].
+3.2. Search Strategy
+The data collection method is based on the search of reliable sources, for which a review
+of articles was carried out, and among which the following databases stand out: IEEE Xplore,
+Sustainability 2023 ,15, 11301 7 of 25
+Scopus, ScienceDirect, and EBSCOHost, among others. From these sources, it is possible to
+show the search terms and literary resources that will be used in the research [94,95].
+The structure for the search of articles was based on the following keywords: 5G AND
+(Hunger OR Income OR poverty OR rural), 5G AND poverty AND technology. The words
+and phrases used yielded 329 articles of which 49 were evaluated on the basis of different
+criteria (Figure 2).
+Sustainability 2023 , 15, x FOR PEER REVIEW 7 of 27 
+ 
+EBSCO Host 7 English 
+Others 6 English 
+This section is structured as follows: (1) Type of study, (2) Search strategy, and (3) 
+Inclusion and exclusion criteria. 
+3.1. Type of Study 
+In order to prepare this article, a systemat ic literature review (SLR) was conducted as 
+a research strategy that allows access to re levant information and synthesis of literature 
+[93]. 
+3.2. Search Strategy 
+The data collection method is based on th e search of reliable sources, for which a 
+review of articles was carried out, and amon g which the following databases stand out: 
+IEEE Xplore, Scopus, ScienceDirect, and EBSCO Host, among others. From these sources, 
+it is possible to show the search terms and literary resources that will be used in the re-
+search [94,95]. 
+The structure for the search of articles was based on the following keywords: 5G AND 
+(Hunger OR Income OR poverty OR rural), 5G AND poverty AND technology. The words 
+and phrases used yielded 329 articles of whic h 49 were evaluated on the basis of di ﬀerent 
+criteria (Figure 2). 
+ 
+Figure 2. Item Inclusion Chart. 
+3.3. Inclusion and Exclusion Criteria 
+The search was carried out using the possi ble combinations within the following 
+ﬁelds: “ Article title, Abst ract, Keywords” of the di ﬀerent databases selected. A series of 
+ﬁlters were applied in order to select the most relevant articles contributing to the research 
+conducted (see Table 2). 
+Table 2. Search strategy deployed. 
+Filter Description 
+Article title 5G AND (Hunger OR Income OR poverty OR rural) 
+Keywords 5G AND poverty AND technology 
+poverty reduction, sustainability 
+Figure 2. Item Inclusion Chart.
+3.3. Inclusion and Exclusion Criteria
+The search was carried out using the possible combinations within the following
+ﬁelds: “Article title, Abstract, Keywords” of the different databases selected. A series of
+ﬁlters were applied in order to select the most relevant articles contributing to the research
+conducted (see Table 2).
+Table 2. Search strategy deployed.
+Filter Description
+Article title 5G AND (Hunger OR Income OR poverty OR rural)
+Keywords 5G AND poverty AND technology poverty reduction, sustainability
+Document Type Journal Article
+Language English, Spanish
+Inclusion criteria:
+ Poverty-related technology items;
+ Articles that have implications with the main digital technologies and their relation to
+a sustainable economy;
+ Articles related to the subject, mainly on the contribution of the use of 5G technology
+and its relationship with the reduction of poverty;
+ We search for articles mainly related to the selected language, except for the titles that
+have to comply with the most important and pre-established keyword.
+Exclusion or discard criteria:
+ Items unrelated to technology and poverty;
+ Articles that do not provide input on the use of digital technologies and the reduction
+of poverty;
+ Articles that do not answer the research questions.
+Sustainability 2023 ,15, 11301 8 of 25
+4. Results
+This chapter shows the results, analysis, and synthesis of the data extracted from the
+selected articles, of which, based on the different inclusion and exclusion criteria, 49 articles
+were ﬁnally used for analysis and systematization. Figure 3 shows the selection procedure.
+Sustainability 2023 , 15, x FOR PEER REVIEW 8 of 27 
+ 
+Document Type Journal Article 
+Language English, Spanish 
+Inclusion criteria: 
+• Poverty-related technology items; 
+• Articles that have implications with the ma in digital technologies and their relation 
+to a sustainable economy; 
+• Articles related to the subject, mainly on th e contribution of the use of 5G technology 
+and its relationship with the reduction of poverty; 
+• We search for articles mainly related to the selected language, except for the titles that 
+have to comply with the most impo rtant and pre-established keyword. 
+Exclusion or discard criteria: 
+• Items unrelated to technology and poverty; 
+• Articles that do not provide input on the us e of digital technologies and the reduction 
+of poverty; 
+• Articles that do not answer the research questions. 
+4. Results 
+This chapter shows the results, analysis, and synthesis of the data extracted from the 
+selected articles, of which, based on the di ﬀerent inclusion and exclusion criteria, 49 arti-
+cles were ﬁnally used for analysis and systematization. Figure 3 shows the selection pro-
+cedure. 
+ 
+Figure 3. PRISMA diagram methodology. 
+Figure 3. PRISMA diagram methodology.
+The following graph (Figure 4) shows the number of articles published by year
+and database.
+The analysis of the articles shows that the researches are pilot projects or future projects,
+compared to 26 researches implemented with the 5G network. Figure 5 shows the number
+of articles, 49, by implementation, broken down by continent. Research conducted in
+Europe comprises 11 articles, followed by Asia and the Americas, and showed higher
+implementation rates.
+The methodology , or bibliometric analysis, allows us to extract the literature through the
+analysis and grouping of co-occurring words, thereby allowing us to identify patterns that
+correspond to the works of different authors [ 96]. Bibliometrics makes it possible to measure
+different aspects of scientific activity, such as the number of publications, citations received,
+collaboration between authors, institutional productivity , and research dissemination [ 97]. It
+is also used to identify trends and patterns in the development of a particular field of study .
+VOSviewer is a visualization tool used in bibliometrics to analyze and visualize co-authorship
+networks, citation networks, and other types of scientific networks [98].
+From the following charts, you can get a more complete and objective view of the
+existing literature. This makes it possible to identify areas with knowledge gaps and to
+better understand the state of research in a speciﬁc ﬁeld. It also helps to identify the Scopus
+and word cloud used in order to highlight relevant articles in the present research. It allows
+the structure of the relationships between authors, institutions, keywords, and scientiﬁc
+Sustainability 2023 ,15, 11301 9 of 25
+documents to be graphically represented. From this, visualization maps were made as
+shown in Figures 6–8.
+Sustainability 2023 , 15, x FOR PEER REVIEW 9 of 27 
+ 
+The following graph (Figure 4) shows the nu mber of articles published by year and 
+database. 
+ 
+Figure 4. Articles by year and database. 
+The analysis of the articles shows that the researches are pilot projects or future pro-
+jects, compared to 26 researches implemented with the 5G network. Figure 5 shows the 
+number of articles, 49, by implementation, broken down by continent. Research con-
+ducted in Europe comprises 11 articles, followed by Asia and the Americas, and showed 
+higher implementation rates. 
+ 
+Figure 5. Distribution of articles by continen t according to their implementation. 
+Figure 4. Articles by year and database.
+Sustainability 2023 , 15, x FOR PEER REVIEW 9 of 27 
+ 
+The following graph (Figure 4) shows the nu mber of articles published by year and 
+database. 
+ 
+Figure 4. Articles by year and database. 
+The analysis of the articles shows that the researches are pilot projects or future pro-
+jects, compared to 26 researches implemented with the 5G network. Figure 5 shows the 
+number of articles, 49, by implementation, broken down by continent. Research con-
+ducted in Europe comprises 11 articles, followed by Asia and the Americas, and showed 
+higher implementation rates. 
+ 
+Figure 5. Distribution of articles by continen t according to their implementation. 
+Figure 5. Distribution of articles by continent according to their implementation.
+Sustainability 2023 ,15, 11301 10 of 25
+Sustainability 2023 , 15, x FOR PEER REVIEW 10 of 27 
+ 
+The methodology, or bibliometric analysis, allows us to extract the literature through 
+the analysis and grouping of co-occurring wo rds, thereby allowing us to identify pa tterns 
+that correspond to the works of di ﬀerent authors [96]. Bibliometrics makes it possible to 
+measure di ﬀerent aspects of scienti ﬁc activity, such as the number of publications, cita-
+tions received, collaboration between authors, institutional productivity, and research dis-
+semination [97]. It is also used to identify trends and pa tterns in the development of a 
+particular ﬁeld of study. VOSviewer is a visualization tool used in bibliometrics to analyze 
+and visualize co-authorship networks, citati on networks, and other types of scienti ﬁc net-
+works [98]. 
+From the following charts, you can get a more complete and objective view of the 
+existing literature. This makes it possible to identify areas with knowledge gaps and to better understand the state of research in a speci ﬁc ﬁeld. It also helps to identify the Scopus 
+and word cloud used in order to highlight relevant articles in the present research. It al-
+lows the structure of the relationships between authors, institutions, keywords, and sci-
+entiﬁc documents to be graphically represented. From this, visualization maps were made 
+as shown in Figures 6–8. 
+ 
+Figure 6. Network visualization of OSNFIM documents available in the Scopus database based on 
+bibliometric analysis. 
+Figure 7 allows us to re ﬂect the word cloud from the systematized articles, from 
+which we can highlight: 5G, po verty, agriculture, green ﬁnance, and blue economy. 
+Figure 6. Network visualization of OSNFIM documents available in the Scopus database based on
+bibliometric analysis.
+Sustainability 2023 , 15, x FOR PEER REVIEW 11 of 27 
+ 
+ 
+Figure 7. Overlay visualization of OSNFIM documents available in the Scopus database: Word 
+cloud. 
+Figure 8 shows the Treemap based on a bibliometric analysis including the percent-
+ages of keywords with the highest recurrence. 
+Figure 7. Overlay visualization of OSNFIM documents available in the Scopus database: Word cloud.
+Sustainability 2023 ,15, 11301 11 of 25
+Sustainability 2023 , 15, x FOR PEER REVIEW 12 of 27 
+ 
+ 
+Figure 8. Visualization of the documents based on bibliometric analysis: TreeMap. 
+5. Findings and Discussion 
+The review was carried out with the main ob jective of showing the impact of the use 
+of 5G technologies on poverty reduction and their relationship in di ﬀerent ﬁelds. The re-
+sults obtained can be used to answer the study’s questions. 
+RQ1. Which sectors have the greatest impact on poverty reduction through the use of 5G 
+technology?  
+The deployment of 5G technology has the potential to have a signi ﬁcant impact on 
+various sectors to reduce poverty. The following are some examples: 
+Agriculture: Access to 5G connectivity can provide farmers in rural areas with real-
+time weather information [99], prices of agricultural products [100], pest management, 
+and other agricultural practices [101,102], allowing them to make more informed deci-
+Figure 8. Visualization of the documents based on bibliometric analysis: TreeMap.
+Figure 7 allows us to reﬂect the word cloud from the systematized articles, from which
+we can highlight: 5G, poverty, agriculture, green ﬁnance, and blue economy.
+Figure 8 shows the Treemap based on a bibliometric analysis including the percentages
+of keywords with the highest recurrence.
+5. Findings and Discussion
+The review was carried out with the main objective of showing the impact of the use of
+5G technologies on poverty reduction and their relationship in different ﬁelds. The results
+obtained can be used to answer the study’s questions.
+RQ1. Which sectors have the greatest impact on poverty reduction through the use of
+5G technology?
+The deployment of 5G technology has the potential to have a signiﬁcant impact on
+various sectors to reduce poverty. The following are some examples:
+Sustainability 2023 ,15, 11301 12 of 25
+Agriculture: Access to 5G connectivity can provide farmers in rural areas with real-
+time weather information [ 99], prices of agricultural products [ 100], pest management,
+and other agricultural practices [ 101,102], allowing them to make more informed decisions
+and increase the efﬁciency of their crops [ 103]. In addition, 5G technology can facilitate
+agricultural automation and the use of smart irrigation systems [ 104], which can improve
+productivity and reduce costs [105].
+Health: 5G technology can improve access to healthcare in remote or underserved ar-
+eas [ 106], enabling telemedicine [ 107,108] and telehealth [ 109]. Remote health services [ 110],
+such as remote medical consultations [ 111], patient monitoring [ 112], and online medical
+training [ 113], can be more effective and affordable with fast and reliable 5G connectiv-
+ity [114]. This may allow for better diagnosis and treatment of diseases [ 115,116], especially
+in communities with limited access to health services.
+Education: 5G connectivity can make online education easier [ 117,118] and access to
+educational resources for disadvantaged communities [ 119,120]. Online classes, distance
+learning, and access to digital educational content can provide learning opportunities for
+people in rural areas [ 121] or with limited access to conventional educational institutions.
+This can help close the educational gap [ 122] and improve employment and economic
+development prospects.
+It is important to keep in mind that these are just a few examples of how 5G technology
+could influence poverty reduction, and that there are many other areas where 5G technology
+could also have a significant impact. In addition, careful and strategic planning is required to
+ensure that 5G technology is used effectively to reduce poverty and improve people’s lives.
+Figure 9 shows the grouping of articles and their analysis by sector according to the
+contribution that the use of 5G technology has on poverty reduction, of which it can be
+highlighted that the sectors: government/society, agriculture, economy/employment, and
+health have the greatest impact with 27%, 25%, 16% and 14% of articles, respectively.
+Sustainability 2023 , 15, x FOR PEER REVIEW 13 of 27 
+ 
+sions and increase the e ﬃciency of their crops [103]. In addition, 5G technology can facil-
+itate agricultural automation and the use of smart irrigation systems [104], which can im-
+prove productivity and reduce costs [105]. 
+Health: 5G technology can improve access to healthcare in remote or underserved 
+areas [106], enabling telemedicine [107,108] and telehealth [109]. Remote health services 
+[110], such as remote medica l consultations [111], patient monitoring [112], and online 
+medical training [113], can be more e ﬀective and a ﬀordable with fast and reliable 5G con-
+nectivity [114]. This may allow for be tter diagnosis and treatment of diseases [115,116], 
+especially in communities with limited access to health services. 
+Education: 5G connectivity can make online education easier [117,118] and access to 
+educational resources for disadvantaged communi ties [119,120]. Online classes, distance 
+learning, and access to digital educational content can provide learning opportunities for 
+people in rural areas [121] or with limited a ccess to conventional educational institutions. 
+This can help close the educational gap [122] and improve employment and economic 
+development prospects. 
+It is important to keep in mind that thes e are just a few examples of how 5G technol-
+ogy could in ﬂuence poverty reduction, and that there are many other areas where 5G 
+technology could also have a signi ﬁcant impact. In addition, careful and strategic plan-
+ning is required to ensure that 5G technology is used e ﬀectively to reduce poverty and 
+improve people’s lives. 
+Figure 9 shows the grouping of articles and their analysis by sector according to the 
+contribution that the use of 5G technology ha s on poverty reduction, of which it can be 
+highlighted that the sectors: government/soc iety, agriculture, economy/employment, and 
+health have the greatest impact with 27%, 25%, 16% and 14% of articles, respectively. 
+ 
+Figure 9. Articles by sector. 
+Table 3 shows in detail the articles’ analysis of how 5G technology can in ﬂuence pov-
+erty reduction in di ﬀerent sectors through the use of innovation and technology plat-
+forms. 
+  
+Figure 9. Articles by sector.
+Table 3 shows in detail the articles’ analysis of how 5G technology can influence poverty
+reduction in different sectors through the use of innovation and technology platforms.
+In summary, the deployment of the 5G network can have a positive impact on different
+sectors and contribute to poverty reduction. By improving access to information, promoting
+entrepreneurship and employment, boosting agricultural productivity, and facilitating
+access to basic services, the 5G network can help bridge the digital divide and generate
+economic development opportunities for the most disadvantaged communities.
+Sustainability 2023 ,15, 11301 13 of 25
+Table 3. 5G technology, with signiﬁcant impact on poverty reduction.
+Sector Quantity Articles
+Health 7 [123–129]
+Education 5 [130–134]
+Agriculture 12 [135–146]
+Finance 3 [147–149]
+Economy/employment 8 [119,150–156]
+Government/society 13 [157–169]
+Below are some of the key contributions of the 5G network and its relationship with
+poverty reduction in different sectors (see Figure 10 and Table 4).
+Sustainability 2023 , 15, x FOR PEER REVIEW 14 of 27 
+ 
+Table 3. 5G technology, with signi ﬁcant impact on poverty reduction. 
+Sector Quantity Articles 
+Health 7 [123–129] 
+Education 5 [130–134] 
+Agriculture 12 [135–146] 
+Finance 3 [147–149] 
+Economy/employment 8 [119,150–156] 
+Government/society 13 [157–169] 
+In summary, the deployment of the 5G network can have a positive impact on di ﬀer-
+ent sectors and contribute to poverty reduction. By improving access to information, pro-
+moting entrepreneurship and employment, boos ting agricultural productivity, and facil-
+itating access to basic services, the 5G networ k can help bridge the digital divide and gen-
+erate economic development opportunities for the most disadvantaged communities. 
+Below are some of the key contributions of the 5G network and its relationship with 
+poverty reduction in di ﬀerent sectors (see Figure 10 and Table 4). 
+ 
+Figure 10. Articles by contribution. 
+  
+Figure 10. Articles by contribution.
+Table 4. Contributions of 5G network-based technologies to poverty reduction in different sectors.
+Contribution Sector Description Articles
+Entrepreneurship and
+employmenteconomy,
+governmentThe 5G network can drive job creation and
+entrepreneurship by enabling innovation in different
+industries. The low latency and high speed of the 5G
+network facilitate the adoption of advanced
+technologies such as virtual, augmented, and mixed
+reality, the Internet of Things (IoT), and Artiﬁcial
+Intelligence. These technologies can drive the
+development of new products and services, generate
+employment opportunities in emerging sectors, and
+foster the creation of new businesses, which in turn
+helps to reduce poverty.[119,150–169]
+Agriculture and
+food securityagricultureAgriculture is a crucial sector for combating poverty,
+especially in rural areas. The 5G network can improve
+agricultural efﬁciency and productivity by enabling the
+use of advanced technologies such as connected sensors,
+smart irrigation systems, and remote crop monitoring.
+These solutions can help farmers optimize resource use,
+improve yields, and reduce production costs, which in
+turn can increase incomes and improve food security for
+vulnerable communities.[135–146]
+Sustainability 2023 ,15, 11301 14 of 25
+Table 4. Cont.
+Contribution Sector Description Articles
+Access to
+basic serviceshealth,
+education,
+ﬁnanceThe 5G network can improve access to basic services
+such as energy, drinking water, and medical care in
+remote or hard-to-reach areas. The fast and reliable
+connectivity of the 5G network enables the deployment
+of smart solutions for energy distribution, water supply
+monitoring, and telemedicine. These solutions can
+improve the quality of life of disadvantaged
+communities by providing essential services more
+efﬁciently and affordably.[123–133,147–149]
+Access to information
+and educationeducation,
+societyAccess to information and education is fundamental to
+overcoming poverty. The 5G network offers faster and
+more reliable connectivity, facilitating access to online
+educational courses, learning platforms, and digital
+content. This provides training and education
+opportunities for people in rural or low-income areas,
+which can improve their employment prospects and
+generate greater economic development.[130,130–133,157–
+159,168–170]
+RQ2. Which 5G network-based technologies contribute to poverty reduction?
+5G network-based technologies have the potential to have a signiﬁcant impact on
+global poverty reduction [ 35,171], although not directly. First, 5G network-based tech-
+nologies can improve access to information and knowledge for people living in rural and
+remote areas [ 49], where high-speed Internet access is limited. The availability of online
+information can help people obtain a more complete education and improve their skills,
+which in turn can lead to greater employability and higher incomes [172].
+In addition, 5G network-based technologies can also improve efﬁciency and produc-
+tivity in agriculture [ 103,141] and other economic sectors, which can create employment
+opportunities and increase incomes in rural areas [ 54]. Improved connectivity can also
+enable small businesses to reach new markets and increase sales, which can help improve
+incomes and reduce poverty.
+However, it is also important to keep in mind that the adoption of 5G network-based
+technologies may require signiﬁcant investment [ 173], which may limit its availability to the
+poorest people. Therefore, a careful approach is needed to ensure that 5G network-based
+technologies are accessible and beneﬁcial to all people, including the most vulnerable.
+Figure 11 shows the most relevant articles based on 5G network-based technologies,
+of which it can be highlighted that the digital technology that has the greatest impact is
+the Internet of Things with eight articles, followed by Artiﬁcial Intelligence (6), mobile
+application (5), Blockchain (5), Machine learning, Big data, E-learning, and Telemedicine
+with four articles.
+It is important to keep in mind that these are just a few examples of how 5G network-
+based technologies could inﬂuence poverty reduction, and that there are many other ﬁelds
+where 5G technology could also have a signiﬁcant impact. In addition, careful and strategic
+planning is required to ensure that 5G network-based technologies are used effectively to
+reduce poverty and improve people’s lives.
+Table 5 shows the items grouped by 5G network-based technologies that have a
+signiﬁcant impact on poverty reduction.
+Figure 12 and Table 6 show the items based on 5G network-based technologies and
+their contribution to poverty reduction.
+Sustainability 2023 ,15, 11301 15 of 25
+Sustainability 2023 , 15, x FOR PEER REVIEW 16 of 27 
+ 
+However, it is also important to keep in mind that the adoption of 5G network-based 
+technologies may require signi ﬁcant investment [173], which may limit its availability to 
+the poorest people. Therefore, a careful approach is needed to ensure that 5G network-based technologies are accessible and bene ﬁcial to all people, including the most vulner-
+able. 
+Figure 11 shows the most relevant articles based on 5G network-based technologies, 
+of which it can be highlighted that the digita l technology that has the greatest impact is 
+the Internet of Things with eight articles, followed by Arti ﬁcial Intelligence (6), mobile 
+application (5), Blockchain (5), Machine learning, Big data, E-learning, and Telemedicine 
+with four articles. 
+It is important to keep in mind that these are just a few examples of how 5G network-
+based technologies could in ﬂuence poverty reduction, and that there are many other ﬁelds 
+where 5G technology could also have a signi ﬁcant impact. In addition, careful and strate-
+gic planning is required to ensure that 5G network-based technologies are used e ﬀectively 
+to reduce poverty and improve people’s lives. 
+ 
+Figure 11. Articles on digital technologies based on the 5G network, classi ﬁed by sector. 
+Table 5 shows the items grouped by 5G netw ork-based technologies that have a sig-
+niﬁcant impact on poverty reduction. 
+Table 5. 5G network-based technologies, with signi ﬁcant impact on poverty reduction. 
+5G Network-Based  
+Technologies Quantity Articles 
+Internet of things 8 [126,135,141,143,144,152,155,168] 
+Artiﬁcial Intelligence 6 [128,129,140,145,148,149] 
+Mobile application 5 [132,136,147,153,169] 
+Blockchain 5 [137,142,156,158,162] 
+Big data 4 [138,159,161,164] 
+Figure 11. Articles on digital technologies based on the 5G network, classiﬁed by sector.
+Sustainability 2023 , 15, x FOR PEER REVIEW 17 of 27 
+ 
+Telemedicine 4 [123–125,127] 
+E-learning 4 [130,130,131,133] 
+Machine learning 4 [146,157,160,167] 
+E-commerce 3 [139,150,154] 
+Deep learning 2 [151,163] 
+Figure 12 and Table 6 show the items bas ed on 5G network-based technologies and 
+their contribution to poverty reduction. 
+ 
+Figure 12. Articles on digital techno logy and their contribution. 
+Table 6. 5G network-based technologies and its contribution, with signi ﬁcant impact on poverty 
+reduction. 
+Contribution 5G Technology Articles 
+Entrepreneurship  
+and employment Big data 
+Blockchain 
+Deep learning 
+E-commerce 
+Internet of things 
+Machine learning 
+Mobile application [159,161,164] 
+[156,158,162] 
+[151,163] 
+[150,154] 
+[152,155,168]  
+[157,160,167] 
+[153,169] 
+Agriculture and  
+food security Artiﬁcial Intelligence 
+Big data 
+Blockchain 
+E-commerce 
+Internet of things 
+Machine learning 
+Mobile application [140,145] 
+[138] 
+[137,142] 
+[139] 
+[135,141,143,144] 
+[146] [136] 
+Figure 12. Articles on digital technology and their contribution.
+Sustainability 2023 ,15, 11301 16 of 25
+Table 5. 5G network-based technologies, with signiﬁcant impact on poverty reduction.
+5G Network-Based Technologies Quantity Articles
+Internet of things 8 [126,135,141,143,144,152,155,168]
+Artiﬁcial Intelligence 6 [128,129,140,145,148,149]
+Mobile application 5 [132,136,147,153,169]
+Blockchain 5 [137,142,156,158,162]
+Big data 4 [138,159,161,164]
+Telemedicine 4 [123–125,127]
+E-learning 4 [130,130,131,133]
+Machine learning 4 [146,157,160,167]
+E-commerce 3 [139,150,154]
+Deep learning 2 [151,163]
+Table 6. 5G network-based technologies and its contribution, with significant impact on poverty reduction.
+Contribution 5G Technology Articles
+Entrepreneurship
+and employmentBig data
+Blockchain
+Deep learning
+E-commerce
+Internet of things
+Machine learning
+Mobile application[159,161,164]
+[156,158,162]
+[151,163]
+[150,154]
+[152,155,168]
+[157,160,167]
+[153,169]
+Agriculture and
+food securityArtiﬁcial Intelligence
+Big data
+Blockchain
+E-commerce
+Internet of things
+Machine learning
+Mobile application[140,145]
+[138]
+[137,142]
+[139]
+[135,141,143,144]
+[146]
+[136]
+Access to basic servicesTelemedicine
+Artiﬁcial Intelligence
+Internet of things
+Mobile application[123–125,127]
+[128,129,148,149]
+[126]
+[147]
+Access to information
+and educationE-learning
+Image processing
+Mobile application[130,131,133]
+[170]
+[132]
+RQ3. What are the applications technologies based on 5G networks with the greatest
+contribution to poverty reduction?
+According to the analysis carried out and as shown in Figure 13, the technological
+application with the greatest implication and contribution to poverty reduction is Precision
+agriculture (8), whose pillar is the monitoring of crops and soils to improve productivity.
+In second place, we have Digital/Internet banking and Smart City with four articles and
+Precision Medicine and Online Education with three and Telesurgery with two articles.
+Table 7 allows us to show the items with the technological applications that have the
+greatest signiﬁcant impact on poverty reduction by making use of the 5G network.
+It is important to keep in mind that these are just a few examples of technological
+applications that could have a signiﬁcant impact on poverty reduction by making use of
+the 5G network and that there are many other possible uses of this technology. In addition,
+careful and strategic planning is required to ensure that 5G network-based technologies
+are used effectively to reduce poverty and improve people’s lives. Figure 14 shows the
+technological applications analyzed for their contribution to poverty reduction through
+the use of the 5G network-based technologies. The subject of the Sustainable Development
+Goals (SDGs) is widely discussed in the literature, and their importance has experienced
+Sustainability 2023 ,15, 11301 17 of 25
+a clear increase in recent years. This trend is evident in the reports published by the
+publisher [ 174], which show a notable increase in the number of articles related to the SDGs.
+Over the last four and a half years, approximately 27,910 articles have been published on
+this topic. Speciﬁcally, it is observed that 7510 articles were published in the year 2021, 8114
+in the year 2022, and the ﬁgure continues to increase in the current year 2023. These data
+are based on the publisher’s reports, which compile information from sources such as the
+Web of Science (WoS). In the studies conducted, speciﬁc keywords such as "Sustainable
+Development Goals" and "SDGs" were used to identify relevant articles related to this topic.
+Sustainability 2023 , 15, x FOR PEER REVIEW 18 of 27 
+ 
+Access to basic services Telemedicine 
+Artiﬁcial Intelligence 
+Internet of things 
+Mobile application [123–125,127] 
+[128,129,148,149] 
+[126] 
+[147] 
+Access to information  and education E-learning 
+Image processing 
+Mobile application [130,131,133] 
+[170] [132] 
+RQ3.  What are the applications technologies ba sed on 5G networks with the greatest con-
+tribution to poverty reduction? 
+According to the analysis carried out and as shown in Figure 13, the technological 
+application with the greatest implication and contribution to poverty reduction is Preci-
+sion agriculture (8), whose pillar is the monitoring of crops and soils to improve produc-
+tivity. In second place, we have Digital/Intern et banking and Smart City with four articles 
+and Precision Medicine and Online Education with three and Telesurgery with two arti-
+cles. 
+ 
+Figure 13. Articles by technological application. 
+Table 7 allows us to show the items with the technological applications that have the 
+greatest signi ﬁcant impact on poverty reduction by  making use of the 5G network. 
+Table 7. Technology applications with signi ﬁcant impact on poverty reduction. 
+Technological  
+Application Area of Application Articles 
+Precision agriculture Crop and soil monitoring for improved 
+productivity. [135–137,143–
+146,167] 
+Online education Access to online educati on in remote areas. [130,131,133] 
+Digital banking/internet 
+banking Access to ﬁnancial and banking services in 
+remote areas. [134,147–149] 
+Smart City Manage the proper functioning of public 
+and private transportation systems. [129,162,168,169] 
+Figure 13. Articles by technological application.
+Sustainability 2023 , 15, x FOR PEER REVIEW 19 of 27 
+ 
+Precision medicine Improve the e ﬀectiveness and safety of 
+treatments, as well as reduce long-term 
+health care costs. [126–128] 
+It is important to keep in mind that these are just a few examples of technological 
+applications that could have a signi ﬁcant impact on poverty reduction by making use of 
+the 5G network and that there are many other possible uses of this technology. In addition, careful and strategic planning is required to ensure that 5G network-based technologies 
+are used e ﬀectively to reduce poverty and improve people’s lives. Figure 14 shows the 
+technological applications analyzed for their contribution to poverty reduction through 
+the use of the 5G network-based technologies . The subject of the Sustainable Development 
+Goals (SDGs) is widely discussed in the liter ature, and their importance has experienced 
+a clear increase in recent years. This trend is evident in the reports published by the pub-
+lisher [174], which show a notable increase in the number of articles related to the SDGs. 
+Over the last four and a half years, approxim ately 27,910 articles have been published on 
+this topic. Speci ﬁcally, it is observed that 7510 articles were published in the year 2021, 
+8114 in the year 2022, and the ﬁgure continues to increase in the current year 2023. These 
+data are based on the publisher’s reports, which compile information from sources such 
+as the Web of Science (WoS). In the studies conducted, speci ﬁc keywords such as ʺSus-
+tainable Development Goals ʺ and ʺSDGsʺ were used to identify relevant articles related to 
+this topic. 
+ 
+Figure 14. Articles by technological application and their contribution to  poverty reduction. 
+6. Conclusions 
+The deployment of 5G network-based technologies has the potential to bridge the 
+digital divide and reduce ineq uality by providing high-speed Internet access in under-
+served rural and urban areas. It can improve productivity and e ﬃciency in key sectors to 
+reduce poverty. Being the most relevant in the government/society, agriculture, econ-
+omy/employment, and health sectors, which mainly allows providing access to real-time 
+information and enables automation. 
+Figure 14. Articles by technological application and their contribution to poverty reduction.
+Sustainability 2023 ,15, 11301 18 of 25
+Table 7. Technology applications with signiﬁcant impact on poverty reduction.
+Technological Application Area of Application Articles
+Precision agriculture Crop and soil monitoring for improved productivity. [135–137,143–146,167]
+Online education Access to online education in remote areas. [130,131,133]
+Digital banking/internet banking Access to ﬁnancial and banking services in remote areas. [134,147–149]
+Smart CityManage the proper functioning of public and private
+transportation systems.[129,162,168,169]
+Precision medicineImprove the effectiveness and safety of treatments, as well as
+reduce long-term health care costs.[126–128]
+6. Conclusions
+The deployment of 5G network-based technologies has the potential to bridge the
+digital divide and reduce inequality by providing high-speed Internet access in under-
+served rural and urban areas. It can improve productivity and efﬁciency in key sectors
+to reduce poverty. Being the most relevant in the government/society, agriculture, econ-
+omy/employment, and health sectors, which mainly allows providing access to real-time
+information and enables automation.
+5G connectivity allows improving access to basic services, such as health care and
+education, in marginalized communities, which contributes to improving the quality of life
+and economic opportunities by making use of different technologies, of which those that
+mainly stand out are the Internet of Things and Artiﬁcial Intelligence.
+Likewise, the applications enabled by the 5G network-based technologies that consid-
+erably inﬂuence poverty reduction and have the greatest impact are Precision agriculture,
+Digital/Internet banking, and Smart City.
+It is important to note that the actual impact of 5G on poverty reduction may vary
+depending on the context and policies implemented. The digital divide is a major barrier
+to poverty reduction. The deployment of the 5G network can bridge this gap by providing
+high-speed connectivity and Internet access in areas where communications infrastructure
+is limited. This enables disadvantaged communities to access educational opportunities,
+ﬁnancial services, remote employment, and other digital resources that can improve their
+lives. The successful implementation of the 5G network is expected to have a positive
+impact on poverty reduction by improving access to basic services, fostering economic
+development, and bridging the digital divide in disadvantaged areas. However, that
+positive impact will only be achieved if the 5G network implementation is successful.
+Although the 5G network has the potential to contribute to poverty alleviation, it also
+has some limitations that should be taken into account:
+Limited infrastructure. Because it requires robust and expensive infrastructure, includ-
+ing base stations, antennas, and ﬁber optics. In rural and low-resource areas, there may be
+limitations in the availability and deployment of the necessary infrastructure, making it
+difﬁcult for poorer communities to access the beneﬁts of the 5G network.
+High costs. Access to services and devices compatible with the 5G network can be
+costly, which can limit adoption and mainly beneﬁt those with greater economic resources.
+This can widen the digital divide and hinder access to opportunities for poor communities.
+Existing digital divide. The implementation of the 5G network may accentuate the
+existing digital divide between urban and rural areas, as well as between different socioe-
+conomic groups. If these inequalities in access are not addressed, poorer communities may
+be left behind and may not fully beneﬁt from the opportunities provided by 5G technology.
+The results of this review allow for future research on the different factors that directly
+or indirectly inﬂuence poverty reduction, as well as provide a reference for the study
+and analysis of the use of 5G network-based technologies in different ﬁelds in order to
+contribute to the equity and inclusion of the economy in rural areas.
+Sustainability 2023 ,15, 11301 19 of 25
+Author Contributions: Conceptualization, M.C.-C.; methodology, J.Z.-P .; validation, J.P .-M.; formal
+analysis, M.C.-C.; investigation, J.P .-M.; data curation, J.Z.-P .; writing–original draft preparation,
+M.C.-C.; writing–review and editing, M.C.-C. and J.P .-M.; visualization, J.Z.-P . All authors have read
+and agreed to the published version of the manuscript.
+Funding: This research received no external funding.
+Institutional Review Board Statement: Not applicable.
+Informed Consent Statement: Not applicable.
+Data Availability Statement: Not applicable.
+Acknowledgments: Authors thank the doctoral program of the Escuela T écnica Superior de Inge-
+nieros de Telecomunicaci ón, Universidad Polit écnica de Madrid, Madrid, Spain.
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+References
+1. ONG Manos Unidas. ¿Quées la Pobreza? ONG Manos Unidas: Madrid, Spain; Available online: https://www.manosunidas.org/
+observatorio/pobreza-mundo/deﬁnicion-pobreza (accessed on 7 September 2022).
+2. United Nations. Acabar Con la Pobreza ; Naciones Unidas: New York, NY, USA. Available online: https://www.un.org/es/global-
+issues/ending-poverty (accessed on 7 September 2022).
+3. PNUD. Objetivos de Desarrollo Sostenible ; Programa De Las Naciones Unidas Para El Desarrollo: New York, NY, USA; Available
+online: https://www.undp.org/es/sustainable-development-goals (accessed on 9 September 2022).
+4. Naciones Unidas. Pobreza–Desarrollo Sostenible. Available online: https://www.un.org/sustainabledevelopment/es/poverty/
+(accessed on 9 September 2022).
+5. Banco Mundial. Seg ún El Banco Mundial, la Pobreza Extrema a Nivel Mundial Contin úa Disminuyendo, Aunque a Un Ritmo
+Más Lento. Available online: https://www.bancomundial.org/es/news/press-release/2018/09/19/decline-of-global-extreme-
+poverty-continues-but-has-slowed-world-bank (accessed on 9 September 2022).
+6. Banco Mundial. Pobreza: Panorama General. Available online: https://www.bancomundial.org/es/topic/poverty/overview
+(accessed on 9 September 2022).
+7. Elavarasan, R.M.; Pugazhendhi, R.; Shaﬁullah, G.M.; Kumar, N.M.; Arif, M.T.; Jamal, T.; Chopra, S.S. Impacts of COVID-19 on
+Sustainable Development Goals and effective approaches to maneuver them in the post-pandemic environment. Environ. Sci.
+Pollut. Res. 2022 ,29, 33957–33987. [CrossRef] [PubMed]
+8. ONU. ONU: La COVID-19 Podr ía Conducir a Una D écada P érdida Para El Desarrollo ; United Nations Inter-Agency Task Force on
+Financing for Development: New York, NY, USA. Available online: https://developmentﬁnance.un.org/fsdr2021-pressrelease-
+spanish (accessed on 7 September 2022).
+9. Banco Mundial. Debido a la Pandemia de COVID-19, El N úmero de Personas Que Viven en la Pobreza Extrema Habr áAumentado
+en 150 Millones Para 2021. 2020. Available online: https://www.bancomundial.org/es/news/press-release/2020/10/07/covid-
+19-to-add-as-many-as-150-million-extreme-poor-by-2021 (accessed on 7 September 2022).
+10. Nikol áev, S.K.; Nikol áaeva, L.B. Impacto de la Pandemia en la Implementaci ón de la ‘Agenda 2030’: ¿Agravaci ón de Problemas O
+Señal Para Actuar? Iberoam érica2021 ,2, 35–59. [CrossRef]
+11. FAO; CEPAL. Fao Y Cepal: Millones de Personas Pueden Caer en la Pobreza Extrema Y El Hambre en 2020 en Am érica Latina Y El
+Caribe Debido Al Impacto de la Pandemia ; Comisi ón Econ ómica para Am érica Latina y el Caribe: Santiago, Chile, 2020; Available
+online: https://www.cepal.org/es/comunicados/fao-cepal-millones-personas-pueden-caer-la-pobreza-extrema-hambre-20
+20-america-latina (accessed on 7 September 2022).
+12. Naciones Unidas. Cómo Evitar Que la Crisis Del COVID-19 SE Transforme en Una Crisis Alimentaria: Acciones Urgentes Contra El
+Hambre en Am érica Latina Y El Caribe ; Comisi ón Econ ómica para Am érica Latina y el Caribe: Santiago, Chile, 2020. Available
+online: https://www.cepal.org/es/publicaciones/45702-como-evitar-que-la-crisis-covid-19-se-transforme-crisis-alimentaria-
+acciones (accessed on 12 September 2022).
+13. UNDP . UNDP in Collaboration with the Ministry of Health to Pilot Smart Anti-Epidemic Robotic Solutions in Kenya ; United Nations
+Development Programme: New York, NY, USA, 2021; Available online: https://www.undp.org/kenya/press-releases/undp-
+collaboration-ministry-health-pilot-smart-anti-epidemic-robotic-solutions-kenya (accessed on 14 September 2022).
+14. Bermeo-Chalco, D.G.; Garc ía-Herrera, D.G.; Mena-Clerque, S.E. Brecha digital en tiempos de pandemia: Perspectivas de padres
+de familia. Epistem. Koin. 2021 ,4, 338–360. [CrossRef]
+15. Partha, A. La Brecha Digital Y Sus Consecuencias Adversas Para Millones de Niños—Humanium. 2021. Available online: https:
+//www.humanium.org/es/la-brecha-digital-y-sus-consecuencias-adversas-para-millones-de-ninos/ (accessed on 19 September 2022).
+16. United Nations Development Programme. An Integrated Global Response is an Investment in Our Future ; Programa de las Naciones
+Unidas para el Desarrollo: New York, NY, USA, 2020; Available online: https://www.undp.org/coronavirus (accessed on
+7 September 2022).
+Sustainability 2023 ,15, 11301 20 of 25
+17. Alkholidi, A.; Alsharabi, N.A.; Hamam, H.; Alshammari, T.S. The 5G Wireless Technology and a Signiﬁcant Economic Growth
+and Sustainable Development. In Proceedings of the 2023 International Conference on Smart Computing and Application
+(ICSCA), Hail, Saudi Arabia, 5–6 February2023; pp. 1–6. [CrossRef]
+18. Gabriel, I.; Gauri, V . Towards a New Global Narrative for the Sustainable Development Goals. In Sustainable Development Goals ;
+Wiley: Hoboken, NY, USA, 2019; pp. 53–70. [CrossRef]
+19. Mobile World Capital Barcelona. Conectividad Inteligente y Servicios Avanzados|La Revoluci ón Digital ; Mobile World Capital
+Barcelona: Barcelona, Spain, 2021; Available online: https://mobileworldcapital.com/conectividad-inteligente-servicios/
+(accessed on 19 September 2022).
+20. UIT. Tecnolog ías Digitales Para El Cumplimiento de Los Objetivos de Desarrollo Sostenible de Las Naciones Unidas. 2021.
+Available online: https://www.itu.int/es/mediacentre/backgrounders/Pages/icts-to-achieve-the-united-nations-sustainable-
+development-goals.aspx (accessed on 19 September 2022).
+21. CEPAL. ODS 1: Poner Fin a la Pobreza en Todas Sus Formas Para Todos en Am érica Latina El Caribe ; Naciones Unidas Cepal: Santiago,
+Chile, 2019.
+22. Fundaci ón Microﬁnanzas BBVA. Tecnolog ía Para Acelerar El Cumplimiento de Los Ods, la Apuesta de la Fundaci ón Microﬁnanzas
+BBV A ; Fundaci ón Microﬁnanzas BBVA: Madrid, Spain, 2019; Available online: https://www.fundacionmicroﬁnanzasbbva.org/
+tecnologia-acelerar-cumplimiento-los-ods-la-apuesta-la-fundacion-microﬁnanzas-bbva/ (accessed on 19 September 2022).
+23. Casal, J.L. La Conectividad Los Objetivos de Desarrollo Sostenible ; Atlas Tecnol ógico: Valencia, Spain, 2021; Available online:
+https://atlastecnologico.com/la-conectividad-y-los-objetivos-de-desarrollo-sostenible/ (accessed on 19 September 2022).
+24. Dangi, R.; Lalwani, P .; Choudhary, G.; You, I.; Pau, G. Study and investigation on 5g technology: A systematic review. Sensors
+2022 ,22, 26. [CrossRef]
+25. Gonz áles, V . El 5G, Mucho M ás Que Una Tecnolog ía; Ideas PwC: London, UK, 2020; Available online: https://ideas.pwc.es/
+archivos/20200131/el-5g-mucho-mas-que-una-tecnologia/ (accessed on 19 September 2022).
+26. Fowdur, T.P .; Indoonundon, M.; Hosany, M.A.; Milovanovic, D.; Bojkovic, Z. Achieving Sustainable Development Goals Through
+Digital Infrastructure for Intelligent Connectivity. In AI and IoT for Sustainable Development in Emerging Countries ; Lecture Notes
+on Data Engineering and Communications Technologies; Springer: Cham, Switzerland, 2022; Volume 105, pp. 3–26. [CrossRef]
+27. Campbell, K.; Cruz, L.; Flanagan, B.; Morelli, B.; O’Neil, B.; T éral, S.; Watson, J. The 5G Economy ; IHS Markit: London, UK, 2019;
+Available online: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/the_ihs_5g_economy_-_
+2019.pdf (accessed on 19 September 2022).
+28. Shaﬁque, K.; Khawaja, B.A.; Sabir, F.; Qazi, S.; Mustaqim, M. Internet of things (IoT) for next-generation smart systems: A review
+of current challenges, future trends and prospects for emerging 5G-IoT Scenarios. IEEE Access 2020 ,8, 23022–23040. [CrossRef]
+29. Khanh, Q.V .; Hoai, N.V .; Manh, L.D.; Le, A.N.; Jeon, G. Wireless Communication Technologies for IoT in 5G: Vision, Applications,
+and Challenges. Wirel. Commun. Mob. Comput. 2022 ,2022 , 3229294. [CrossRef]
+30. Wang, Y. Development of the Digital Economy: A Case Study of 5G Technology. In Digital Transformation in Industry. Lecture Notes
+in Information Systems and Organisation ; Kumar, V ., Leng, J., Akberdina, V ., Kuzmin, E., Eds.; Springer: Cham, Switzerland, 2022;
+Volume 54. [CrossRef]
+31. World Economic Situation and Prospects 2023|Department of Economic and Social Affairs. Available online: https://www.un.
+org/development/desa/dpad/publication/world-economic-situation-and-prospects-2023/ (accessed on 26 April 2023).
+32. Reddy, A.A. Electronic national agricultural markets: The way forward. Curr. Sci. 2018 ,115, 826–837. [CrossRef]
+33. Lnu, M. Impact of Policy Reforms on Development of Agricultural Markets and Food-Processing Industries View Project A
+Amarender Reddy ICAR-Central Research Instititute for Dryland Agriculture. 2019. Available online: https://www.researchgate.
+net/publication/330540139 (accessed on 28 June 2023).
+34. Dieye, C.T.; Hathie, M.L.; Amin, S.A.A. Les determinants de la demande d’importation de riz au Senegal. Approuv épar le
+Comit éde mémoire. 2008. Available online: https://repository.uneca.org/handle/10855/43617 (accessed on 4 May 2023).
+35. Mundial, B. Desarrollo Digital. 2022. Available online: https://www.bancomundial.org/es/topic/digitaldevelopment/overview
+(accessed on 3 May 2023).
+36. del Portillo, I.; Eiskowitz, S.; Crawley, E.F.; Cameron, B.G. Connecting the other half: Exploring options for the 50% of the
+population unconnected to the internet. Telecomm. Policy 2021 ,45, 102092. [CrossRef]
+37. Arango-Lopera, C.A.; Cruz-Gonz ález, M.C.; Rivera, B.X.M.; Garc ía, D.G.; Delgado, M.F. Brecha digital: Una revisi ón de literatura
+en español. Tsaﬁqui Rev. Cient íﬁca En Cienc. Soc. 2022 ,12, 19. [CrossRef]
+38. ITU. Facts and Figures 2022—Internet Use. 2022. Available online: https://www.itu.int/itu-d/reports/statistics/2022/11/24/ff2
+2-internet-use/ (accessed on 3 May 2023).
+39. CEPAL—Naciones Unidas. Brecha Digital Podr ía Ampliarse en Am érica Latina ; Comisi ón Econ ómica para Am érica Latina y el
+Caribe: Santiago, Chile, 2002; Available online: https://www.cepal.org/es/comunicados/brecha-digital-podria-ampliarse-
+america-latina (accessed on 3 May 2023).
+40. FCC—Federal Communications Commission. Communications Marketplace Report ; Federal Communications Commission: Wash-
+ington, DC, USA, 2022. Available online: https://www.fcc.gov/document/2022-communications-marketplace-report (accessed
+on 3 May 2023).
+41. UNESCO. Education: From School Closure to Recovery. Available online: https://www.unesco.org/en/covid-19/education-
+response (accessed on 3 May 2023).
+Sustainability 2023 ,15, 11301 21 of 25
+42. Katzis, K.; Mfupe, L.; Hussien, H.M. Opportunities and Challenges of Bridging the Digital Divide using 5G enabled High Altitude
+Platforms and TVWS spectrum. In Proceedings of the 2020 8th International Conference on Communications and Networking,
+Hammamet, Tunisia, 27–30 October 2020. [CrossRef]
+43. Oinas-Kukkonen, H.; Karppinen, P .; Kekkonen, M.; Advanced, O. 5G and 6G Broadband Cellular Network Technologies as Enablers
+of New Avenues for Behavioral Influence with Examples from Reduced Rural-Urban Digital Divide. Urban Sci. 2021 ,5, 60. [CrossRef]
+44. GSMA. GSMA-State-of-Mobile-Internet-Connectivity-Report-2020 ; GSMA: London, UK, 2020.
+45. Ahad, A.; Tahir, M.; Sheikh, M.A.; Ahmed, K.I.; Mughees, A.; Numani, A. Technologies Trend towards 5G Network for Smart
+Health-Care Using IoT: A Review. Sensors 2020 ,20, 4047. [CrossRef] [PubMed]
+46. Siriwardhana, Y.; Gür, G.; Ylianttila, M.; Liyanage, M. The role of 5G for digital healthcare against COVID-19 pandemic:
+Opportunities and challenges. ICT Express 2021 ,7, 244–252. [CrossRef]
+47. Zhu, W. Research on the Blended Teaching Mode Reform of University Physical Education Curriculum Based on the Integration
+of 5G Cloud Computing and Multimedia. Mob. Inf. Syst. 2021 ,2021 , 4035878. [CrossRef]
+48. Wu, W.; Lu, B. Construction of Wireless Sensor Network Video Surveillance System for Multimedia Classroom Education and
+Teaching under 5G Communication Network. J. Sens. 2022 ,2022 , 6385391. [CrossRef]
+49. ITU. Facts and Figures 2022—Internet Use in Urban and Rural Areas. 2022. Available online: https://www.itu.int/itu-d/reports/
+statistics/2022/11/24/ff22-internet-use-in-urban-and-rural-areas/ (accessed on 25 April 2023).
+50. Jiménez, D.L. Reseña de ‘la Inteligencia Artiﬁcial Y El Futuro de la Humanidad’, de John Lennox. Temas Debates 2022 ,44, 177–181.
+Available online: http://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1853-984X2022000200177&lng=es&nrm=iso&
+tlng=es (accessed on 4 May 2023).
+51. Arencibia, M.G.; Cardero, D.M.; Arencibia, M.G.; Cardero, D.M. Dilemas éticos en el escenario de la inteligencia artiﬁcial. Econ.
+Soc. 2020 ,25, 93–109. [CrossRef]
+52. Curzon, J.; Kosa, T.A.; Akalu, R.; El-Khatib, K. Privacy and Artiﬁcial Intelligence. IEEE Trans. Artif. Intell. 2021 ,2, 96–108.
+[CrossRef]
+53. Hu, Y.; Kuang, W.; Qin, Z.; Li, K.; Zhang, J.; Gao, Y.; Li, W.; Li, K. Artiﬁcial Intelligence Security: Threats and Countermeasures.
+ACM Comput. Surv. 2021 ,55, 1–36. [CrossRef]
+54. Goyal, A.; Aneja, R. Artiﬁcial intelligence and income inequality: Do technological changes and worker’s position matter?
+J. Public Aff. 2020 ,20, e2326. [CrossRef]
+55. Kim, P . AI and Inequality. 2021. Available online: https://papers.ssrn.com/abstract=3938578 (accessed on 4 May 2023).
+56. European Commission. A European Approach to Artiﬁcial Intelligence|Shaping Europe’s Digital Future. Available online:
+https://digital-strategy.ec.europa.eu/en/policies/european-approach-artiﬁcial-intelligence (accessed on 4 May 2023).
+57. White House—OSTP . The Biden Administration Launches the National Artiﬁcial Intelligence Research Resource Task Force ; The White
+House: Washington, DC, USA, 2021. Available online: https://www.whitehouse.gov/ostp/news-updates/2021/06/10/the-
+biden-administration-launches-the-national-artiﬁcial-intelligence-research-resource-task-force/ (accessed on 4 May 2023).
+58. National Development and Reform Commission. Aviso Del Consejo de Estado Sobre Impresi ón Y Distribuci ón Del Plan de Desarrollo
+de Una Nueva Generaci ón de Inteligencia Artificial (Guo Fa [2017] No. 35) _Government Columna Abierta de Informaci ón. 2017.
+Available online: http://www.gov .cn/zhengce/content/2017-07/20/content_5211996.htm (accessed on 4 May 2023).
+59. Interrante, V .; Höllerer, T.; L écuyer, A. Virtual and Augmented Reality. IEEE Comput. Graph. Appl. 2018 ,38, 28–30. [CrossRef]
+60. Yin, K.; He, Z.; Xiong, J.; Zou, J.; Li, K.; Wu, S.T. Virtual reality and augmented reality displays: Advances and future perspectives.
+J. Phys. Photonics 2021 ,3, 022010. [CrossRef]
+61. Memarsadeghi, N.; Varshney, A. Virtual and Augmented Reality Applications in Science and Engineering. Comput. Sci. Eng.
+2020 ,22, 4–6. [CrossRef]
+62. Xanthidis, D.; Manolas, C.; Paul, S.; Xanthidou, O.K. Virtual and Augmented Reality: Enhancing the learning experience in
+higher education in the U.A.E. Current standing research directions. In Proceedings of the 2020 7th International Conference on
+Information Technology Trends, ITT 2020, Abu Dhabi, United Arab Emirates, 25–26 November 2020; pp. 206–211. [CrossRef]
+63. Su, S.; Perry, V .; Bravo, L.; Kase, S.; Roy, H.; Cox, K.; Dasari, V .R. Virtual and Augmented Reality Applications to Support Data
+Analysis and Assessment of Science and Engineering. Comput. Sci. Eng. 2020 ,22, 27–39. [CrossRef]
+64. Radianti, J.; Majchrzak, T.A.; Fromm, J.; Wohlgenannt, I. A systematic review of immersive virtual reality applications for higher
+education: Design elements, lessons learned, and research agenda. Comput. Educ. 2020 ,147, 103778. [CrossRef]
+65. Rachevsky, D.C.; De Souza, V .C.; Nedel, L. Visualization and interaction in immersive virtual reality games: A user evaluation
+study. In Proceedings of the 2018 20th Symposium on Virtual and Augmented Reality, SVR 2018, Foz do Iguacu, Brazil, 28–30
+October 2018; pp. 89–98. [CrossRef]
+66. Cruz-Neira, C.; Fern ández, M.; Portal és, C. Virtual Reality and Games. Multimodal Technol. Interact. 2018 ,2, 8. [CrossRef]
+67. Yang, K.C.C.; Kang, Y. Integrating Virtual Reality and Augmented Reality into Advertising Campaigns: History, Technology, and
+Future Trends. In Encyclopedia of Computer Graphics and Games ; Springer: Cham, Switzerland, 2018; pp. 1–9. [CrossRef]
+68. Wedel, M.; Bign é, E.; Zhang, J. Virtual and augmented reality: Advancing research in consumer marketing. Int. J. Res. Mark. 2020 ,
+37, 443–465. [CrossRef]
+69. Benvegnu, G.; Pluchino, P .; Garnberini, L. Virtual morality: Using virtual reality to study moral behavior in extreme accident
+situations. In Proceedings of the 2021 IEEE Conference on Virtual Reality and 3D User Interfaces, VR 2021, Lisboa, Portugal,
+27 March–1 April 2021; pp. 316–325. [CrossRef]
+Sustainability 2023 ,15, 11301 22 of 25
+70. Bohil, C.J.; Alicea, B.; Biocca, F.A. Virtual reality in neuroscience research and therapy. Nat. Rev. Neurosci. 2011 ,12, 752–762.
+[CrossRef] [PubMed]
+71. Yokoyama, I.; Sarai, T.; Asai, T.; Kitou, N.; Nozaki, H.; Kondo, Y.; Nomura, Y.; Morizane, A.; Sekikawa, M.; Liu, D. Virtual reality
+and augmented reality applications and simulation in vascular access management with three-dimensional visualization. J. Vasc.
+Access 2019 ,20(Suppl. S1), 65–70. [CrossRef]
+72. Cie´ slik, B.; Mazurek, J.; Rutkowski, S.; Kiper, P .; Turolla, A.; Szczepa´ nska-Gieracha, J. Virtual reality in psychiatric disorders: A
+systematic review of reviews. Complement. Ther. Med. 2020 ,52, 102480. [CrossRef]
+73. Asadzadeh, A.; Samad-Soltani, T.; Rezaei-Hachesu, P . Applications of virtual and augmented reality in infectious disease
+epidemics with a focus on the COVID-19 outbreak. Inform. Med. Unlocked 2021 ,24, 100579. [CrossRef]
+74. Das, K.; Fatima, Z.; Fatima, M. Review: Future of Virtual Reality and Augmented Reality. Int. J. Res. Anal. Rev. 2018 ,18–23 .
+Available online: https://ijrar.org/viewfull.php?&p_id=IJRAR1944004 (accessed on 4 May 2023).
+75. Alturki, R.; Gay, V . Augmented and virtual reality in mobile ﬁtness applications: A survey. In EAI/Springer Innovations in
+Communication and Computing ; Springer: Cham, Switzerland, 2019; pp. 67–75.
+76. Napier, T.; Lee, I. Using mobile-based augmented reality and object detection for real-time Abalone growth monitoring. Comput.
+Electron. Agric. 2023 ,207, 107744. [CrossRef]
+77. Bagheri, H.; Noor-A-Rahim, M.; Liu, Z.; Lee, H.; Pesch, D.; Moessner, K.; Xiao, P . 5G NR-V2X: Toward Connected and Cooperative
+Autonomous Driving. IEEE Commun. Stand. Mag. 2021 ,5, 48–54. [CrossRef]
+78. Zhang, Y.; Chen, G.; Du, H.; Yuan, X.; Cheriet, M.; Kadoch, M. Real-Time Remote Health Monitoring System Driven by 5G
+MEC-IoT. Electronics 2020 ,9, 1753. [CrossRef]
+79. Hameed, K.; Bajwa, I.S.; Sarwar, N.; Anwar, W.; Mushtaq, Z.; Rashid, T. Integration of 5G and block-chain technologies in smart
+telemedicine using IoT. J. Healthc. Eng. 2021 ,2021 , 8814364. [CrossRef]
+80. Lin, T.W.; Hsu, C.L.; Le, T.V .; Lu, C.F.; Huang, B.Y. A Smartcard-Based User-Controlled Single Sign-On for Privacy Preservation in
+5G-IoT Telemedicine Systems. Sensors 2021 ,21, 2880. [CrossRef]
+81. Mistry, I.; Tanwar, S.; Tyagi, S.; Kumar, N. Blockchain for 5G-enabled IoT for industrial automation: A systematic review, solutions,
+and challenges. Mech. Syst. Signal. Process. 2020 ,135, 106382. [CrossRef]
+82. Attaran, M. The impact of 5G on the evolution of intelligent automation and industry digitization. J. Ambient Intell. Humaniz.
+Comput. 2021 ,1, 1–17. [CrossRef]
+83. Ansari, J.; Andersson, C.; de Bruin, P .; Farkas, J.; Grosjean, L.; Sachs, J.; Torsner, J.; Varga, B.; Harutyunyan, D.; König, N.; et al.
+Performance of 5G Trials for Industrial Automation. Electronics 2022 ,11, 412. [CrossRef]
+84. Thompson, J.; Ge, X.; Wu, H.-C.; Irmer, R.; Jiang, H.; Fettweis, G.; Alamouti, S. 5G wireless communication systems: Prospects
+and challenges [Guest Editorial]. IEEE Commun. Mag. 2014 ,52, 62–64. [CrossRef]
+85. Andrews, J.G.; Buzzi, S.; Choi, W.; Hanly, S.V .; Lozano, A.; Soong, A.C.K.; Zhang, J.C. What will 5G be? IEEE J. Sel. Areas Commun.
+2014 ,32, 1065–1082. [CrossRef]
+86. Mundial, B. Tasa de Incidencia de la Pobreza, Sobre la Base de $1.90 Por D ía (2011 Ppa) (% De la Poblaci ón)|Data. 2021. Available
+online: https://datos.bancomundial.org/indicador/SI.POV .DDAY (accessed on 3 May 2023).
+87. CEPAL. Panorama Social de Amecia Latina 2021 ; Naciones Unidas: New York, NY, USA, 2022; pp. 1–247.
+88. Sameti, M.; Esfahani, R.D.; Haghighi, H.K. Theories of Poverty: A comparative Analysis. Kuwait Chapter Arab. J. Bus. Manag. Rev.
+2012 ,1, 45–61.
+89. GSMA. 2020 Mobile Industry Impact Report: Sustainable Development Goals ; GSMA: London, UK, 2020.
+90. 5G in China: Outlook and Regional Comparisons. Available online: https://data.gsmaintelligence.com/research/research/
+research-2017/5g-in-china-outlook-and-regional-comparisons (accessed on 3 May 2023).
+91. Campbell, K.; Difﬂey, J.; Flanagan, B.; Morelli, B.; O’neil, B.; Sideco, F. IHS Economics/IHS Technology the 5G Economy: How 5G
+Technology Will Contribute to the Global Economy ; IHS: London, UK, 2017.
+92. Page, M.J.; McKenzie, J.E.; Bossuyt, P .M.; Boutron, I.; Hoffmann, T.C.; Mulrow, C.D.; Shamseer, L.; Tetzlaff, J.M.; Akl, E.A.;
+Brennan, S.E.; et al. The Prisma 2020 Statement: An Updated Guideline for Reporting Systematic Reviews. BMJ 2021 ,372, n71.
+[CrossRef] [PubMed]
+93. Xiao, Y.; Watson, M. Guidance on Conducting a Systematic Literature Review. J. Plan. Educ. Res. 2019 ,39, 93–112. [CrossRef]
+94. La Compresi ón Textual a Partir de los Recursos Literarios. Available online: https://www.eumed.net/rev/atlante/2020/01/
+comprension-textual.html (accessed on 2 April 2023).
+95. Pozzo, M.I. Alfabetizaci ón acad émica en la universidad: Recursos literarios adicionales para aprender a investigar. Rev. Abralin
+2021 ,20, 1094–1103. [CrossRef]
+96. Donthu, N.; Kumar, S.; Mukherjee, D.; Pandey, N.; Lim, W.M. How to conduct a bibliometric analysis: An overview and
+guidelines. J. Bus. Res. 2021 ,133, 285–296. [CrossRef]
+97. van Eck, N.J.; Waltman, L. Software survey: VOSviewer, a computer program for bibliometric mapping. Scientometrics 2010 ,
+84, 523–538. [CrossRef]
+98. VOSviewer—Visualizing Scientiﬁc Landscapes. Available online: https://www.vosviewer.com/ (accessed on 6 April 2023).
+99. Huseien, G.F.; Shah, K.W. Potential Applications of 5G Network Technology for Climate Change Control: A Scoping Review of
+Singapore. Sustainability 2021 ,13, 9720. [CrossRef]
+Sustainability 2023 ,15, 11301 23 of 25
+100. Mangra, N.; Behmann, F.; Thakur, A.; Popescu, A.; Suciu, G., Jr.; Giannattasio, G.; Uppal, R.; Montlouis, W. White Paper—5G Enabled
+Agriculture Ecosystem: Food Supply Chain, Rural Development, and Climate Resiliency ; IEEE: Manhattan, NY , USA, 2023; pp. 1–40.
+101. Wang, S. Research on poverty alleviation mode and internal mechanism of rural e-commerce with 5G VR technology. In
+Proceedings of the ACM International Conference Proceeding Series, Dalian, China, 24–26 September 2021; pp. 2036–2040.
+[CrossRef]
+102. van Hilten, M.; Wolfert, S. 5G in agri-food—A review on current status, opportunities and challenges. Comput. Electron. Agric.
+2022 ,201, 107291. [CrossRef]
+103. Meng, H.; Cheng, Y. Research on key technologies of intelligent agriculture under 5G environment. J. Phys. Conf. Ser. 2019 ,1345 ,
+042057. [CrossRef]
+104. Xue, C.; Feng, Y.; Bai, F.; Liu, T. A Drip Irrigation Remote Control System Using 5G-IoT Technology. In Lecture Notes of the Institute
+for Computer Sciences, Social-Informatics and Telecommunications Engineering, LNICST ; Springer: Cham, Switzerland, 2022; Volume
+413, pp. 182–192.
+105. Tang, Y.; Dananjayan, S.; Hou, C.; Guo, Q.; Luo, S.; He, Y. A survey on the 5G network and its impact on agriculture: Challenges
+and opportunities. Comput. Electron. Agric. 2021 ,180, 105895. [CrossRef]
+106. Shrivastava, S.; Chandra, S.; Askari, M. Factors Inﬂuencing Adoption of Disruptive Technologies in Healthcare in India: A Review.
+In Proceedings of the ICPC2T 2022—2nd International Conference on Power, Control and Computing Technologies, Proceedings,
+Raipur, India, 1–3 March 2022. [CrossRef]
+107. Moglia, A.; Georgiou, K.; Marinov, B.; Georgiou, E.; Berchiolli, R.N.; Satava, R.M.; Cuschieri, A. 5G in Healthcare: From COVID-19
+to Future Challenges. IEEE J. Biomed. Health Inform. 2022 ,26, 4187–4196. [CrossRef] [PubMed]
+108. Wei, T. Exploration and prospect of 5G application in telemedicine. Chin. J. Surg. 2020 ,58, 1–4. [CrossRef]
+109. Raza, M.; Le, M.H.; Aslam, N.; Le, C.H.; Le, N.T.; Le, T.L. Telehealth technology: Potentials, challenges and research directions for
+developing Countries. IFMBE Proc. 2018 ,63, 523–528.
+110. Li, D. 5G and intelligence medicine—How the next generation of wireless technology will reconstruct healthcare? Precis. Clin.
+Med. 2019 ,2, 205–208. [CrossRef]
+111. Javaid, M.; Haleem, A.; Singh, R.P .; Suman, R. 5G technology for healthcare: Features, serviceable pillars, and applications. Intell.
+Pharm. 2023 ,1, 2–10. [CrossRef]
+112. Devi, D.H.; Duraisamy, K.; Armghan, A.; Alsharari, M.; Aliqab, K.; Sorathiya, V .; Das, S.; Rashid, N. 5G Technology in Healthcare
+and Wearable Devices: A Review. Sensors 2023 ,23, 2519. [CrossRef]
+113. Xu, J.; Cui, Y.; Huang, X.; Mo, S.; Wang, L.; Su, G.; Cheng, Y. The Prospect of 5G Technology Applied to Distance Medical
+Education and Clinical Practice. Creat. Educ. 2020 ,11, 2837–2845. [CrossRef]
+114. Ahmed, N.; Abid, A.; Rasheed, S.; Farooq, M.S.; Shahzadi, A.; Mubarik, I. Impact of telecommunication network on future of
+telemedicine in healthcare: A systematic literature review. Artic. Int. J. Adv. Appl. Sci. 2022 ,9, 122–138. [CrossRef]
+115. Pandav, K.; Te, A.G.; Tomer, N.; Nair, S.S.; Tewari, A.K. Leveraging 5G technology for robotic surgery and cancer care. Cancer Rep.
+2022 ,5, e1595. [CrossRef]
+116. Bekaroo, G.; Santokhee, A.; Augusto, J.C. 5G Smart and Innovative Healthcare Services: Opportunities, Challenges, and
+Prospective Solutions. In 5G Multimedia Communication ; CRC Press: Boca Raton, FL, USA, 2020; pp. 279–297. [CrossRef]
+117. Mokhtar, U.B.; Ahmad, J.B. 5G Communications: Potential Impact on Education Technology in Higher Ed. In Proceedings of the
+International Multidisciplinary Conference (IMC 2020), Bali, Indonesia, 24–26 January 2020.
+118. Sumallika, T.; Raju, D.P .V .M.; Indira, D.D.N.V .S.L.S.; Lakshmi, P .R. An Overview of E-Learning and its Challenges in India. Int. J.
+Mech. Eng. 2022 ,7, 314–319.
+119. Denkenberger, D.; Way, J.; Pearce, J.M. Educational pathways to remote employment in isolated communities. J. Hum. Secur. 2015 ,
+11, 34–44. [CrossRef]
+120. Wanka, F.A.; Rena, R. The impact of educational attainment on household poverty in South Africa: A case study of Limpopo
+province1. Afr. J. Sci. Technol. Innov. Dev. 2019 ,11, 597–609. [CrossRef]
+121. Agarwal, U.; Dave, P .; Tiwari, A.; Upadhyay, V .; Sankhe, M.; Shrivastav, S. Implementation of 5G Technology in Rural Education
+of India. In Proceedings of the IBSSC 2022—IEEE Bombay Section Signature Conference, Mumbai, India, 8–10 December 2022.
+[CrossRef]
+122. Ravishankar, V .; Marshall, A.M. Teaching an Undergraduate 5G Technology and Security Course, and Its Outcomes. In
+Proceedings of the SIGCSE 2023—Proceedings of the 54th ACM Technical Symposium on Computer Science Education, Toronto,
+ON, Canada, 15–18 March 2023; Volume 2, p. 1405. [CrossRef]
+123. Samuels-Kalow, M.; Jaffe, T.; Zachrison, K. Digital disparities: Designing telemedicine systems with a health equity aim. Emerg.
+Med. J. 2021 ,38, 474–476. [CrossRef] [PubMed]
+124. Navarro, E.M.; Álvarez, A.N.R.; Anguiano, F.I.S. A new telesurgery generation supported by 5G technology: Beneﬁts and future
+trends. Procedia Comput. Sci. 2022 ,200, 31–38. [CrossRef]
+125. Kirshenbaum, E.; Rhee, E.Y.; Gettman, M.; Spitz, A. Telemedicine in Urology: The Socioeconomic Impact. Urol. Clin. N. Am. 2021 ,
+48, 215–222. [CrossRef]
+126. Haleem, A.; Javaid, M.; Singh, R.P .; Suman, R. Medical 4.0 technologies for healthcare: Features, capabilities, and applications.
+Internet Things Cyber-Phys. Syst. 2022 ,2, 12–30. [CrossRef]
+Sustainability 2023 ,15, 11301 24 of 25
+127. Ahmad, I.; Asghar, Z.; Kumar, T.; Li, G.; Manzoor, A.; Mikhaylov, K.; Shah, S.A.; Höyhtyä, M.; Reponen, J.; Hussko, J.; et al.
+Emerging Technologies for Next Generation Remote Health Care and Assisted Living. IEEE Access 2022 ,10, 56094–56132.
+[CrossRef]
+128. Wang, L.; Hawkins-Daarud, A.; Swanson, K.R.; Hu, L.S.; Li, J. Knowledge-Infused Global-Local Data Fusion for Spatial Predictive
+Modeling in Precision Medicine. IEEE Trans. Autom. Sci. Eng. 2022 ,19, 2203–2215. [CrossRef]
+129. Hurst, W.; Montañez, C.A.C.; Shone, N.; Al-Jumeily, D. An Ensemble Detection Model Using Multinomial Classiﬁcation of
+Stochastic Gas Smart Meter Data to Improve Wellbeing Monitoring in Smart Cities. IEEE Access 2020 ,8, 7877–7898. [CrossRef]
+130. Maurer, H.; Schinagl, W. Designing E-Learning Programs for Rural Social Transformation and Poverty Reduction. In World
+Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education 2007 ; Association for the Advancement of
+Computing in Education (AACE): San Diego, CA, USA, 2007; pp. 6325–6340. Available online: https://www.learntechlib.org/
+primary/p/26793/ (accessed on 9 May 2023).
+131. Khan, H.; Williams, J.B. Poverty Alleviation Through Access to Education: Can E-Learning Deliver? SSRN Electron. J. 2006 .
+[CrossRef]
+132. Lechman, E.; Popowska, M. Harnessing digital technologies for poverty reduction. Evidence for low-income and lower-middle
+income countries. Telecomm. Policy 2022 ,46, 102313. [CrossRef]
+133. Uwizeyimana, E.D. Analysing the importance of e-government in times of disruption: The case of public education in Rwanda
+during COVID-19 lockdown. Eval. Program Plann. 2022 ,91, 102064. [CrossRef] [PubMed]
+134. Murthy, C.S.H.N.; Mathur, G. Designing e-learning programs for rural social transformation and poverty reduction. Turk. Online
+J. Distance Educ. 2008 ,9, 169–179.
+135. Naqvi, S.M.Z.A.; Saleem, S.R.; Tahir, M.N.; Li, S.; Hussain, S.; Ul Haq, S.I.; Awais, M. Role of 5G and 6G Technology in Precision
+Agriculture. Environ. Sci. Proc. 2022 ,23, 3. [CrossRef]
+136. Tomaszewski, L.; Kołakowski, R.; Zag órda, M. Application of Mobile Networks (5G and Beyond) in Precision Agriculture. IFIP
+Adv. Inf. Commun. Technol. 2022 ,652, 71–86.
+137. Xu, D.; Gao, Y.; Xiao, X. Precision Poverty Alleviation Methods in the Agricultural Field Based upon Wireless Communication
+Networks and Blockchain. Wirel. Commun. Mob. Comput. 2022 ,2022 , 2687445. [CrossRef]
+138. Zhu, C.; Lu, W.; Zhao, W.; Hong, Z.; Chen, C. On-Site Energy Consumption Technologies and Prosumer Marketing for Distributed
+Poverty Alleviation Photovoltaic Linked to Agricultural Loads in China. IEEE Access 2020 ,8, 191561–191573. [CrossRef]
+139. Li, G.; Qin, J. Income effect of rural E-commerce: Empirical evidence from Taobao villages in China. J. Rural Stud. 2022 ,96, 129–140.
+[CrossRef]
+140. Long, H.; Fu, X.; Kong, W.; Chen, H.; Zhou, Y.; Yang, F. Key technologies and applications of rural energy internet in China. Inf.
+Process. Agric. 2022, in press. [CrossRef]
+141. LoPiccalo, K. Impact of broadband penetration on U.S. Farm productivity: A panel approach. Telecomm. Policy 2022 ,46, 102396.
+[CrossRef]
+142. Quayson, M.; Bai, C.; Sarkis, J. Technology for Social Good Foundations: A Perspective from the Smallholder Farmer in Sustainable
+Supply Chains. IEEE Trans. Eng. Manag. 2021 ,68, 894–898. [CrossRef]
+143. Arrubla-Hoyos, W.; Ojeda-Beltr án, A.; Solano-Barliza, A.; Rambauth-Ibarra, G.; Barrios-Ulloa, A.; Cama-Pinto, D.; Arrabal-Campos, F.M. ;
+Martínez-Lao, J.A.; Cama-Pinto, A.; Manzano-Agugliaro, F. Precision Agriculture and Sensor Systems Applications in Colombia through
+5G Networks. Sensors 2022 ,22, 7295. [CrossRef] [PubMed]
+144. Berto, F.; Ardagna, C.; Torrente, M.; Manenti, D.; Ferrari, E.; Calcante, A.; Oberti, R.; Fra’, C.; Ciani, L. A 5G-IoT enabled Big Data
+infrastructure for data-driven agronomy. In Proceedings of the 2022 IEEE Globecom Workshops, GC Wkshps 2022, Rio de Janeiro,
+Brazil, 4–8 December 2022; pp. 588–594. [CrossRef]
+145. Bhatti, M.R.; Akyol, A.; Rosigkeit, H.; Matzke, L.; Grabenhorst, I.; G ómez, J.M. Living lab research project ‘5G Smart Country’—Use of
+5G technology in precision agriculture exemplified by site-specific fertilization. In Lecture Notes in Informatics (LNI), Proceedings—Series
+of the Gesellschaft fur Informatik (GI) ; Gesellschaft für Informatik e.V .: Bonn, Germany , 2022; V olume P-328, pp. 101–110.
+146. Murugamani, C.; Shitharth, S.; Hemalatha, S.; Kshirsagar, P .R.; Riyazuddin, K.; Naveed, Q.N.; Islam, S.; Ali, S.P .M.; Batu, A.
+Machine Learning Technique for Precision Agriculture Applications in 5G-Based Internet of Things. Wirel. Commun. Mob. Comput.
+2022 ,2022 , 6534238. [CrossRef]
+147. V ong, J.; Mandal, P .; Song, I. Digital Banking for Alleviating Rural Poverty in Indonesia: Some Evidences ; Springer: Singapore, 2016; pp. 3–18.
+[CrossRef]
+148. Wan, X.; Qie, X. Poverty alleviation ecosystem evolutionary game on smart supply chain platform under the government ﬁnancial
+platform incentive mechanism. J. Comput. Appl. Math. 2020 ,372, 112595. [CrossRef]
+149. How, M.L.; Cheah, S.M.; Khor, A.C.; Chan, Y.J. Artiﬁcial intelligence-enhanced predictive insights for advancing ﬁnancial
+inclusion: A human-centric ai-thinking approach. Big Data Cogn. Comput. 2020 ,4, 8. [CrossRef]
+150. Peng, C.; Ma, B.; Zhang, C. Poverty alleviation through e-commerce: Village involvement and demonstration policies in rural
+China. J. Integr. Agric. 2021 ,20, 998–1011. [CrossRef]
+151. Ni, Y.; Li, X.; Ye, Y.; Li, Y.; Li, C.; Chu, D. An Investigation on Deep Learning Approaches to Combining Nighttime and Daytime
+Satellite Imagery for Poverty Prediction. IEEE Geosci. Remote Sens. Lett. 2021 ,18, 1545–1549. [CrossRef]
+152. Ma, Y . Blue Economy Symbiosis Mechanism Based on 5G Network and Internet of Things. Microprocess. Microsyst. 2021 ,80, 103561.
+[CrossRef]
+Sustainability 2023 ,15, 11301 25 of 25
+153. Ye, Y.; Chen, S.; Li, C. Financial technology as a driver of poverty alleviation in China: Evidence from an innovative regression
+approach. J. Innov. Knowl. 2022 ,7, 100164. [CrossRef]
+154. Santos, S.C.; Neumeyer, X. The Technologization of Entrepreneurial Processes: A Poverty Perspective. IEEE Trans. Eng. Manag.
+2023 ,70, 1174–1185. [CrossRef]
+155. Wang, Q.; Miao, X. Innovative Ecological Economic System Based on 5G Network and Internet of Things. Microprocess. Microsyst.
+2021 ,80, 103558. [CrossRef]
+156. Baralla, G.; Pinna, A.; Tonelli, R.; Marchesi, M. Waste management: A comprehensive state of the art about the rise of blockchain
+technology. Comput. Ind. 2023 ,145, 103812. [CrossRef]
+157. Hersh, J.; Engstrom, R.; Mann, M. Open data for algorithms: Mapping poverty in Belize using open satellite derived features and
+machine learning. Inf. Technol. Dev. 2021 ,27, 263–292. [CrossRef]
+158. Ning, X.; Ramirez, R.; Khuntia, J. Blockchain-enabled government efﬁciency and impartiality: Using blockchain for targeted
+poverty alleviation in a city in China. Inf. Technol. Dev. 2021 ,27, 599–616. [CrossRef]
+159. Zhang, J.; Zhang, Y.; Cheng, M.; Yu, N.; Wei, X.; Zhang, Z. Impact of Information Access on Poverty Alleviation Effectiveness:
+Evidence from China. IEEE Access 2019 ,7, 149013–149025. [CrossRef]
+160. Wang, L. Improving the performance of precision poverty alleviation based on big data mining and machine learning. J. Intell.
+Fuzzy Syst. 2021 ,40, 6617–6628. [CrossRef]
+161. Liu, H.; Liu, Y.; Qin, Z.; Zhang, R.; Zhang, Z.; Mu, L. A Novel DBSCAN Clustering Algorithm via Edge Computing-Based Deep
+Neural Network Model for Targeted Poverty Alleviation Big Data. Wirel. Commun. Mob. Comput. 2021 ,2021 , 5536579. [CrossRef]
+162. Mora, H.; Mendoza-Tello, J.C.; Varela-Guzm án, E.G.; Szymanski, J. Blockchain technologies to address smart city and society
+challenges. Comput. Hum. Behav. 2021 ,122, 106854. [CrossRef]
+163. Stark, T.; Wurm, M.; Zhu, X.X.; Taubenböck, H. Satellite-Based Mapping of Urban Poverty with Transfer-Learned Slum Mor-
+phologies. IEEE J. Sel. Top. Appl. Earth Obs. Remote Sens. 2020 ,13, 5251–5263. [CrossRef]
+164. Goel, R.K.; Vishnoi, S. Urbanization and sustainable development for inclusiveness using ICTs. Telecomm. Policy 2022 ,46, 102311.
+[CrossRef]
+165. Blake, A.; Garzon, M.Q. Boundary objects to guide sustainable technology-supported participatory development for poverty
+alleviation in the context of digital divides. Electron. J. Inf. Syst. Dev. Ctries. 2012 ,51, 1–25. [CrossRef]
+166. Raji, M.O.; Ayoade, O.B.; Usoro, A. The Prospects and Problems of Adopting ICT for Poverty Eradication in Nigeria. Electron. J.
+Inf. Syst. Dev. Ctries. 2006 ,28, 1–9. [CrossRef]
+167. Domingo, M.C. An Overview of Machine Learning and 5G for People with Disabilities. Sensors 2021 ,21, 7572. [CrossRef]
+168. Payal, M.; Dixit, P .; Dutt, V . Drones in Smart Cities. In AI and IoT-Based Intelligent Automation in Robotics ; Wiley: Hoboken, NJ,
+USA, 2021; pp. 205–228. [CrossRef]
+169. Khayyatkhoshnevis, P .; Choudhury , S.; Latimer, E.; Mago, V . Smart City Response to Homelessness. IEEE Access 2020 ,8, 11380–11392.
+[CrossRef]
+170. Ma, M.; Wu, Y.; Guo, N.; Chen, L.; Gong, Q.; Li, J. A Parallel Processing Model for Accelerating High-Resolution Geo-Spatial
+Accessibility Analysis. IEEE Access 2018 ,6, 52936–52952. [CrossRef]
+171. Mundial, B. La Revoluci ón Tecnol ógica Est áCambiando la Manera en que Medimos la Pobreza. 2017. Available online: https://
+www.bancomundial.org/es/news/immersive-story/2017/07/26/the-tech-revolution-thats-changing-how-we-measure-poverty (ac-
+cessed on 27 April 2023).
+172. World Bank. The World by Income and Region. Available online: https://datatopics.worldbank.org/world-development-
+indicators/the-world-by-income-and-region.html (accessed on 25 April 2023).
+173. ITU. Connecting Humanity Assessing Investment Needs of Connecting Humanity to the Internet by 2030 ; ITU: Geneva, Switzerland, 2020.
+174. Ali, S.M.; Appolloni, A.; Cavallaro, F.; D’Adamo, I.; Di Vaio, A.; Ferella, F.; Gastaldi, M.; Ikram, M.; Kumar, N.M.; Martin, M.A.; et al .
+Development Goals towards Sustainability . Sustainability 2023 ,15, 9443. [CrossRef]
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.

@@ -1,0 +1,912 @@
+Machine Learning Based Approach for Sustainable Social Protection
+Policies in Developing Societies
+Zahid Mumtaz1&Peter Whiteford1
+Accepted: 19 November 2020
+#Springer Science+Business Media, LLC, part of Springer Nature 2021
+Abstract
+Machine learning has been increasingly used for making informed public policy decisions, however, its application in the area of
+social protection in developing societies has been largely overlooked. We have employed unsupervised machine learning K-
+means clustering technique for exploring a big data that comprised of 88 attributes and 570 instances for better targeting of
+households that are in urgent need of welfare from the government. The clusters formed showed common patterns relating to
+insecurities in terms of loss of income and property, unemployment, disasters and disease etc. faced by households in each
+cluster. We found that households falling in rural areas jurisdictions face severe insecurities compared to other localities and are in
+urgent need of social protection interventions. We concluded that by employing K-means clustering unsupervised machine
+learning approach big data (even if it is limited) can be explored effectively for better targeting of social protection interventions
+for both developing and smart societies. The unsupervised machine learning technique presented in this study is an efficient
+approach because it can be used by societies that are facing data constraints and can achieve optimal results for increasing the
+welfare of poor by using the said approach.
+Keywords Artificial intelligence .Machine learning .K-means clustering .Big data .Social protection .Smart and developing
+societies
+1 Introduction
+We are in an era of information revolution where data are
+produced and stored in every field at an unprecedented rate
+[1,2]. This provides social scientists and policy makers with
+an opportunity to build and test theories using these latest data
+analysis techniques [ 3]. By combining social theory with com-
+puter science, we can utilise big data to predict and hopefully
+answer major problems faced by different societies [ 4]. The
+use of artificial intelligence (AI), in the area of public policy is
+relatively new [ 5,6]. One of the AI instruments, which isbecoming widely popular is machine learning (ML), [ 7]. ML
+techniques emerged primarily from computer science and en-
+gineering but recently its application in the area of public
+policy has increased because of the development of the avail-
+ability of data, open-source software and sophisticated ML
+data analysis techniques [ 8]. Social policy is an important area
+of public policy which deals with poverty reduction and in-
+creasing the welfare of the population [ 9]. It is aimed at im-
+proving the well-being and livelihoods of those who are dis-
+advantaged in a society through a range of mechanisms such
+as social protection and provisions of health and education
+etc.1[9]. Social policy mechanisms in most high-income
+countries are well developed and play a vital role in combat-
+ting poverty and are considered an essential tool for economic
+development in these countries [ 10]. However, social policy
+outside the developed world is fragmented and governments
+in developing countries are faced with fiscal, data and capacity
+constraints which are a major impediment to the effective
+implementation of social policy instruments such as social
+protection [ 11,12]. In addition, poor targeting of the people
+1As the purpose of this paper is not to explain the social policy therefore a
+very brief explanation is provided here.*Zahid Mumtaz
+Zahid.mumtaz@anu.edu.au
+Peter Whiteford
+peter.whiteford@anu.edu.au
+1Crawford school of public policy, College of Asia and Pacific,
+Australian National University, Canberra, Australian Capital
+Territory 2601, Australiahttps://doi.org/10.1007/s11036-020-01696-z
+/ Published online: 7 January 2021Mobile Networks and Applications (2021) 26:159–173
+who are in need of welfare and institutional weaknesses is a
+major impediment in the successful formulation and imple-
+mentation of social protection programmes in developingcountries.
+Pakistan is a developing country that has the fifth largest
+population in the world. Its GDP per capita in 2018 was USD1482 in purchasing power terms or 132nd out of 189 countries
+and regions. Around 31% of the population are estimated to
+live in poverty and its 2018 ranking on the United NationsDevelopment Programme (UNDP), Human Development
+Index is 152 out of 189 countries. While there are a range of
+official data sources on living conditions and wellbeing inPakistan, many of these are dated representing a major data
+constraint. Therefore, for the purpose of this study, a survey of
+570 households from 14 different cities in Pakistan was con-ducted, which shows more in-depth data
+2on living conditions
+and their relationships to different forms of social protection.The complexity of this big data collected motivates the use ofthe latest data analysis techniques to more comprehensively
+explore and target the disadvantage for the provision of wel-
+fare. As a result, this article will propose a novel methodologyto explore this large data by using unsupervised machine
+learning (UML), K-means clustering technique and argue that
+through the application of this technique, better targeting of
+the population for social prot ection interventions can be
+achieved that will not only be useful for its formulation but
+also assist in overcoming institutional weaknesses in the de-
+veloping countries.
+The article is structured as follows. First, a review of the
+literature showing the application of ML techniques in variousareas of public policy will be presented. Second, based on the
+findings from the literature, the lack of the application of MLtechniques in the area of social protection is identified as a
+major gap. Thereafter, we will explain that how this paper will
+bridge this gap by using UML K-means clustering techniqueto explore a survey data followed by a brief explanation of the
+concept of social protection. Third, the methodology of survey
+data collection used in this article is explained along withreasons for using UML K-means clustering technique to ex-
+plore this survey data. We will then explain UML K means
+clustering technique and use this approach to explore the saidsurvey data. We will also compare the results of K-means
+clustering technique with UML DBSCAN (Density-based
+spatial clustering of applications with noise) clustering ap-proach for the purpose of utilising the best results. Fourth,
+the results of four clusters formed by using the UML K-
+means clustering technique will be explained by using de-scriptive statistics to show the need and priority of social pro-
+tection interventions for the households surveyed. Finally, we
+present conclusion and implications of this study for futureresearch.2 Use of machine learning in public policy –A
+review of the literature
+ML algorithms such as decision trees, dimension reduction
+methods, K-means nearest neighbour, support vector models,
+and penalized regression can be used to improve the effective-ness of public policies that have significant social and eco-
+nomic implications and can go beyond policy management to
+have a theoretical impact [ 13–15]. Several studies indicate that
+ML techniques have been used for making informed decisions
+in policy areas such as improving health policy, reforming
+education sector, improving tax policy and addressing climatechange issues [ 14]. The advantage of ML methods over tradi-
+tional statistical tools is that they provide new approaches toimprove estimation of causal effects, which can reduce thereliance of these estimates on modelling assumptions and
+thereby enhancing the credibility of policy analysis. In addi-
+tion, ML places great emphasis on model checking (throughholdout samples and cross-validation) and model shrinkage
+(adjusting predictions toward the mean to reduce overfitting)
+making it a better approach for policy analysis [ 16]. In the
+succeeding paragraphs, a review of the studies conducted in
+the various areas of public policy where ML has been used for
+policy analysis will be presented.
+Burscher et al. [ 17] used a ML approach for the automatic
+coding of policy issues to apply it on news articles and parlia-mentary questions and compared it with human annotations.
+The results showed that ML algorithms performed better than
+human coders and generalizations can be made across con-texts highlighting implications for methodological advances
+and empirical theory testing. Andini et al. [ 14] argue that
+effectiveness of tax rebate scheme in Italy can be improved
+by selecting the beneficiaries of the scheme through using ML
+algorithms. This use of ML approach for targeting the bene-
+ficiaries helped in saving 29.5% (about 2 billion euro) of thefunds earmarked to the scheme. Kasy [ 18] in his qusai exper-
+iment combines optimal taxation and insurance theory withML and nonparametric Bayesian decision theory to propose aframework based on a standard social welfare function by
+using a data set of a health insurance experiment. When the
+ML algorithms were applied to the dataset, the values obtain-ed for the optimal policy choice through ML were substantial-
+ly different from those obtained using the standard statistics
+approach. The results obtained through ML algorithms pointstoward a large area of potential applications for these methods
+in informing policy decisions. Ballestar at al. [ 7] conducted a
+study in the area of higher education for identifying the long-
+term effects of research conducted by university researchers
+by using six years of program data developed in Madrid. They
+design a ML multilevel model: automated nested longitudinalclustering, to discover on whom, when, and for how long the
+policies adopted as a result of the research have an effect.
+They argue that the findings of this study are relevant for
+288 attributes were collected against a household.160 Mobile Netw Appl (2021) 26:159–173
+government agencies and universities to understand the pro-
+ductivity of academics working under long-term incentive-
+based programs and for maximizing the generation of knowl-edge. Chalfin et al. [ 19] in a similar study used data on teacher
+tenure decision to show that large social welfare gains can beachieved from using ML tools to predict worker productivity.
+Kleinberg et al. [ 15] and Ashrafian and Darzi [ 20]a r g u e
+that ML approach can be utilised for achieving the objectivesand social welfare gains of health policy such as creating theconditions that ensure good health, social care for an entire
+population through preventive strategies, protection from dis-
+ease, promotion of healthy lifestyles, and population screen-ing through knowledge capture. Brady et al. [ 21] used a large
+data set from the US census bureau to compare the perfor-mance of ML algorithms with manual classification of publichealth expenditures to determine, if ML approach could pro-
+vide a faster and a cheaper alternative. Compared with manual
+classification, the ML algorithms produced more accurate es-timates showing that ML is a time and cost saving tool for
+estimating public health spending in the US that can be used in
+public health organizations to evaluate the impact of evidencebased public health resource allocation. Pan et al. [ 22]i nt h e i r
+study used administrative data for 6457 women collected bythe department of human services, Illinois, for a period of one
+year to develop a model for adverse birth prediction and im-
+prove upon the existing paper-based risk assessment by usingML approach. ML algorithms developed and then compared
+with paper-based risk assessment for early assessment of ad-
+verse birth risk among pregnant women as a means of improv-ing the allocation of social services. ML algorithms
+outperformed the current paper-based risk assessment by up
+to 36%. It was estimated that improvements obtained as aresult of ML algorithms will allow 100 to 170 additional
+high-risk pregnant women screened for program eligibility
+each year to receive services that would have otherwise beenunobtainable which shows potential for machine learning to
+move government agencies toward a more data informed ap-
+proach to evaluating risk and p roviding social services.
+Benites-Lazaro et al. [ 23] argue that ML algorithms can be a
+very powerful tool to provide a different approach of handlingcomplex issues such as climate change and energy. Using amixed method approach, an unsupervised probabilistic
+modelling was combined with discourse analysis to examine
+the changes in debates related to ethanol production in Braziland its relationship with climate change and food security.
+The approach was useful in explaining; the discourse of the
+various actors on climate change, ethanol, and food securityissues in Brazil and the narrative of various actors over a
+period of ten years. Hino et al. [ 24] argue that public agencies
+aiming to enforce environmental regulation with limited re-
+sources can use ML algorithms to achieve their objectives
+such as predicting the likelihood of a facility failing a water-
+pollution inspection and proposing inspection for high-riskfacilities. Despite all the advantages that ML provides for
+informed policy decisions, Athey [ 8] argue that ML driven
+policies may deprive stakeholders of the knowledge about
+how and why policies are made, raising issues like transpar-
+ency, interpretability, fairness, or discrimination, therefore,
+public should be informed of the processes that are undertakenby public agencies.
+3 Finding and gaps in literature
+As discussed in the previous section, various studies indicatethe use of ML based approach in different areas of public
+policy such as health, education, tax and climate change pol-
+icy, for making and improving policy decisions. In addition,the ML approach has been combined with other interpretative
+research techniques such as discourse analysis for a more in-
+depth examination of a policy problem. Ballestar at al. [ 7]
+argue that for big data to achieve its full potential in policy
+studies, multi-disciplinary approaches are needed that build on
+new computational algorithms from the ML literature, but alsothat bring in the methods and practical learning from decades
+of multi- disciplinary research using empirical evidence to
+inform policy decisions. Despite the fact that ML techniqueshave been applied in various areas of public policy, however,
+its application in the area of social protection - a major field of
+social policy in developing countries, for the better identifica-tion and targeting of populations within a country who require
+immediate social protection interventions has been largely
+overlooked, which presents a major gap in the literature. Thenext section of the paper highlights that how this paper will fill
+in this gap, by first explaining the concept of social protection
+and then proposing a methodology by using UML K-means
+clustering technique, to accurately identify populations pres-
+ent in various regions of a country, who are in urgent need ofsocial protection interventions.
+4 Social protection and data constraints
+in developing countries
+Poverty is a social problem and in the absence of active redis-
+tributive governmental policies coupled with widely shared
+economic growth, it can continue to span over generationsgiving rise to serious health, education and other societal prob-
+lems [ 25]. Social policies are a subset of public policies that
+includes state actions to protect weakest members of a com-
+munity in particular, as well as responding to the social needs
+of all the members of a society in general [ 9,26]. Social
+protection is an important social policy tool that has been
+adopted by several developing countries and international do-
+nor agencies to combat poverty and increasing the welfare of
+the poor [ 27,28]. However, developing countries are faced161 Mobile Netw Appl (2021) 26:159–173
+with financial constraints, which limits not only their capacity
+to fund large-scale social protection programmes but also re-
+duces their coverage [ 12]. In addition, factors such as poor
+targeting and lack of data availability remains a major imped-
+iment towards the successful implementation of social protec-
+tion programmes [ 29–31]. By applying the latest data analysis
+techniques some data constraints can be overcome, which can
+lead to the improvements in the well-being of individuals in
+developing countries [ 32].
+5 Methodology for data collection
+and reasons for using K-means clustering
+technique
+This article uses a cross sectional survey dataset collected as
+part of the first author ’s PhD research.3This survey was con-
+ducted in 14 different cities in Pakistan including 570 house-
+holds that were receiving informal assistance from religious
+institutions. The cities were randomly selected based on themulti-dimensional poverty index (MPI).
+4From every decile of
+MPI at least one city was randomly selected. Three to eightreligious institutions from each said city ’s rural and urban
+areas were randomly selected and from the record of every
+religious institution, at least four to eight households were
+randomly selected for the survey. The questions in the surveywere based on household characteristics, income and jobs/
+activities of households members, their assets, risks and
+shocks faced by the households, different kinds and duration
+of formal social protection received by the households and
+kinds and duration of informal support received by house-holds through means such as family, friends, landlord, non-
+governmental organisations (NGOs), religious institutions
+and employer etc. There were 88 attributes (variables) againstwhich the responses of each household was recorded. Based
+on the research objectives, which are to identify the dimen-
+sions of need in a developing country context and use this fordetermining better targeting of social protection interventions,
+this study chose a UML K-means clustering technique. In
+addition, at his stage, the purpose of the study is not to makepredictions, therefore a UML clustering technique best suits
+the desired outcome of this study. An advantage of using
+UML clustering is that it requires no parameters (explicit la-bels), to be provided to the UML algorithms that targets to
+optimally minimize the human bias while forming clusters.
+Whereas, other statistical software such as SPSS or STATArequire input parameters (explicit labels), in order to form
+clusters. It is because of this very reason that this study is using
+UML algorithms to explore a large survey data set. As far aswe are aware, this is the first study where the UML K-means
+clustering technique has been used to explore a survey data in
+order to identify population and regions within a country forsocial protection interventions.
+5.1 K-means clustering
+Clustering [ 33], an UML approach, determines the way data is
+distributed in some space called “Density Estimation ”.I no t h -
+er words, clustering is the process of grouping together the
+similar instances based on similarity of their features or attri-
+butes without using training-base and assigning labels to in-stances.
+5There are various ways [ 34] for measuring the fea-
+ture similarity based on attribute types such as: cosine simi-larity for vector-based data, jaccard similarity for set baseddata or euclidean distance for point data. This article employs
+euclidean distance-based similarity measures since the avail-
+able data can only be interpreted as independent points.Clustering algorithms have different variations [ 35]t h a tc a n
+be chosen based on desired output, nature of data and exper-imental parameters. The types of clustering algorithms thatwere evaluated for this study are: K-means clustering,
+DBSCAN (Density-based spatial clustering of applications
+with noise) clustering, hierarchical clustering and gaussianmixture clustering. After comprehensive analysis, K-means
+clustering was selected for clustering and DBSCAN for com-
+parison. K-means clustering is also called exclusive clusteringthat necessarily assigns each instance to a cluster value (leav-
+ing no outlier). An instance in the dataset that has been made
+part of one cluster can never be part of another cluster (non-overlapping). In K-means clustering, it is a crucial aspect to
+decide upon how many clusters can be made over the existing
+distribution of dataset instances. So, the Elbow method [ 36]
+was exploited to have “inertia value ”i.e. optimal number of
+clusters (here we got 4 clusters to model the instances opti-mally). Moreover, the metric of silhouette distance was usedthat is the measure of inter-cluster distances. K-mean cluster-
+ing model which has the maximum silhouette distance is
+regarded as best [ 37–39], which in this case was 0.44063. A
+detailed view of evaluating different parameters of K-means
+clustering is provided in Table 1.
+DBSCAN [ 4] is another technique that is used in this paper
+for comparing with K means clustering.
+6In DBSCAN ap-
+proach, a cluster is initiated, if reasonable number of points
+is placed in a region else the points are regarded as noise (esp. 3Australian National University ethics protocol: 2019/377
+4In Pakistan, the Multidimensional poverty Index (MPI) is a way of measur-
+ing poverty. MPI combines various deprivations that affect a household across
+three dimensions: education, health, and living standards and 11 indicatorsspread across these 3 dimensions. A household is considered multi-dimensionally poor if it is deprived in at least 33% of the weighted indicators[40]. Details of the cities is provided in Table A of the appendix5In various ML techniques labels are assigned to instances and trainig data is
+used for constructing models. However, in k means clustering no training datais used and no labels are assigned to to instances for forming clusters.
+6In DBSCAN dense region is a proximity, where the minimum number of
+instances are accumulated to establish a new cluster.162 Mobile Netw Appl (2021) 26:159–173
+the ones in low-density regions). Density of cluster is deter-
+mined by the points through neighbourhood called Epsilon
+(also called disk size). The parameters used for DBSCAN
+clustering including optimal ones, are given in Table 2.
+From Tables 1and2, it is clear that the maximum silhou-
+ette distance (i.e. 0.44063) is obtained by using K-means clus-tering technique. In addition, the number of clusters in K-means is four with no outliers as compared to DBSCAN that
+has formed 3 clusters with 87 outliers that are treated as 87independent clusters, therefore, K-means clustering technique
+stands a better choice for the analysis of this data.
+5.2 Description of clusters
+Four clusters; cluster0, cluster1, cluster2 and cluster3 wereformed by using a UML K-means clustering algorithm.
+Tables 3,4and5shows the number of households in each
+cluster, the percentage of total rural urban
+7areas in each clus-
+ter and the number of households of every city in each cluster.In addition, the percentage of the number of households that
+every city has within a particular cluster and the percentageshare of rural and urban households of each city in each cluster
+is given in Tables BandCof the appendix. Tables 3,4and5
+indicate that cluster0 and cluster3 have the majority of the
+households belonging to rural areas with 67.40% and
+84.20% respectively. Whereas, cluster1 and cluster3 have ma-
+jority of the households belonging to urban areas with 91.40%and 69.50% respectively. Cluster0 and Cluster3 has the ma-
+jority of the representation of households from cities that have
+high MPI (Table Aof the appendix). This is more prominent
+in case of cluster3, which has no households in cities such asLahore, Chakwal, Gujranwala and Faisalabad: the cities haveless then 20% of MPI (Table Aof the appendix). Cluster1 and
+cluster2 has majority of the households that belong to citieswith low MPI. The case is more prominent in cluster2 whichhas almost no to negligible presence of households from cities
+such as Barkhan, Bajor, UpperDir and Bhakkar; these cities
+have high MPI (Table Aof the appendix). The brief analysis
+shows that cluster0 and 3 are similar in terms rural-urban
+based households and MPI, however, cluster3 is a more ex-
+treme case with majority of its households falling in high MPIrural areas. Similarly, cluster1 and 2 have similar number
+rural- urban households and MPI based presence (Tables B
+Table 2 Evaluation of Parameters for DBSCAN Clustering
+Sr
+NoEpsilon Min
+PointsClusters Outliers Average Silhouette
+Distance
+1 5 3 7 288 −0.21423170029391006
+2 5 4 4 319 0.09579946839607748
+3 5 5 3 335 −0.0863223531547006
+45 1 0 3 4 0 7 −0.10238636017417664
+57 3 5 7 2 −0.013542326770429502
+6 7 4 3 87 0.20213496492473393Best results
+7 4 3 87 0.20213496492473393Table 3 Number of
+households in each
+clusterCluster Number of households
+03 90
+14 7
+29 5
+33 8
+7In Pakistan, rural and urban areas are present within the geographical limits
+of a city. Rural areas are generally referred to villages where the process the
+urbanization is limited or has not taken place and people rely on informalemployment mechanisms such as agriculture etc. Whereas, urban areas aregenerally referred to cities where process of urbanization has taken place andthere are opportunities of formal employment. For administering rural areasgovernment has formed union councils and for urban areas municipal corpo-rations are present.Table 1 Evaluation of Parameters for K-Means Clustering
+Sr No No of Clusters Iterations Average Silhouette Distance
+12
+2
+2100
+200
+3000.31167404372524425
+0.42167404372524425
+0.37167404372524425
+23
+331002003000.195712525448885070.195712525448885070.19571252544888507
+3 4
+4
+4100
+200
+3000.4406300642801672
+0.29063007427901271
+0.3022564279111273
+45
+551002003000.16965638757618010.16965638757618010.1696563875761801
+56
+66100
+200
+3000.19121033960102746
+0.12121033960102746
+0.12121033960102746
+67
+771002003000.121210339601027460.121226646527296660.12122664652729666
+78
+88100
+200
+3000.2625846808150078
+0.11625846808150078
+0.11625846808150078
+89
+991002003000.115842016118581960.215842016118581960.11584201611858196
+41 0
+1010100
+200
+3000.22116262184732944
+0.12116262184732944
+0.12116262184732944
+Best results 4 100 0.4406300642801672163 Mobile Netw Appl (2021) 26:159–173
+andCof the appendix). However, cluster2 have majority of
+households belonging to low MPI urban areas (Tables Band
+Cof the appendix).
+6 Results
+As mentioned earlier, during the survey the data was collected
+against 88 attributes for each household and a total of 570
+households were surveyed from 14 different cities. These at-
+tributes have been grouped into household characteristics, as-sets held by the households, risks and shocks faced by the
+households, formal social protection received by the house-
+holds through various sources, informal social protection re-ceived by the households through various sources and benefits
+received from religious institutions such as madrassas. In the
+following paragraphs, we will explain the results of four clus-ters in terms of said grouped attributes.6.1 Household characteristics of clusters
+The average household size of cluster0 and cluster3 is 8.7 and16 respectively, whereas the cluster1 and cluster2 has an av-
+erage household size of 9.1 and 7 respectively (Table 6). The
+details of the average number of adult male and children and
+the adult female and children (in terms of percentage) are
+given in Tables DandEof the appendix. Cluster0 and cluster3
+has the lowest household income of 100,000 to 15,0000 PKR
+and 150,000 to 200,000 PKR per year respectively (Table 7).
+Whereas, cluster1 and 2 has the household income of 1.3million PKR and 500,000 to 550,000 PKR per year respec-tively (Table 7). Table 7further indicates that each household
+member in cluster0, cluster1, cluster2 and cluster3 is living onapproximately 18 to 28 cents, 2.4 US dollar, 1.2 to 1.3 USdollar and 14 to 19 cents per day respectively. The details of
+the percentage number of households that fall in different
+income brackets is given in the Table E1of the appendix. In
+terms of employment, the majority of the heads of the
+Table 5 Number of households in each cluster –City wise
+Cluster0 Cluster1 Cluster2 Cluster3 Total number of
+households surveyed
+Rural Urban Total Rural Urban Total Rural Urban Total Rural Urban Total
+T o b a t e k s i n g h 95 1 4 15 624 610 12 7
+Barkhan 54 0 54 0 0 0 0 0 0 2 0 2 56Bajor 36 0 36 0 0 0 0 0 0 12 0 12 48
+Upper Dir 26 0 26 0 0 0 1 0 1 5 0 5 32Vehari 12 14 26 0 2 2 4 3 7 3 0 3 38Faisalabad 16 12 28 1 3 4 2 5 7 0 0 0 39M u l t a n 96 1 5 03 301 110 12 0Gujrawala 6 1 7 0 3 3 4 6 10 0 0 0 20
+Chakwal 3 1 4 0 1 1 10 11 21 0 0 0 26
+Lodhran 15 15 30 1 0 1 1 2 3 1 0 1 35Okara 18 16 34 0 0 0 1 0 1 1 2 3 38Kasur 21 19 40 0 0 0 0 1 1 0 1 1 42Bakkhar 23 26 49 1 1 2 3 0 3 3 1 4 58DG khan 15 10 25 0 0 0 1 4 5 3 2 5 35Lahore 0 2 2 0 25 25 0 29 29 0 0 0 56Total 263 127 390 4 43 47 29 66 95 32 6 38 570Table 4 Percentage of rural and urban areas of all cities in each cluster
+Cluster0 Cluster1 Cluster2 Cluster3
+Rural Urban Total Rural Urban Total Rural Urban Total Rural Urban Total
+67.40% 32.50% 100% 8.50% 91.40% 100% 30.50% 69.50% 100% 84.20% 15.70% 100%164 Mobile Netw Appl (2021) 26:159–173
+households are employed, with an 85.13% employment rate in
+cluster0, 100% employment rate in cluster1, 98% employ-
+ment rate in cluster2 and 84.21% employment rate in cluster3(Table 8). Further analysis about the nature of employment of
+the head of the households indicate that almost 74% of theheads of the households of cluster0 are working in the infor-mal sector such as daily wages labour, road side vendors,
+tenants, small scale farming on own land for subsistence, or
+child labour, while almost 15% are not employed because ofsome disability or disease. The case is even more prominent in
+cluster3 where almost 90% of heads of the household are
+either unemployed or working in low paid informal sectorjobs (Table 9). Cluster1 has almost 80% of the households
+working in formal sector which includes government, formalprivate sector jobs and working in the defence with no case of
+child labour. Similarly, cluster2 has almost 55% of formal
+sector employment (Table 9). The other members of the
+households of cluster0 and cluster3 are involved in informal
+sector activities such as working for others on their farms,
+daily wages, looking after livestock etc. (Tables FandIof
+the appendix). Informal employment amongst other members
+of the households in cluster1 and cluster2 is relatively low as
+compared to cluster0 and cluster1 (Tables FandIof the
+appendix). Almost 42% of households in cluster0 and 56%
+of the households in cluster3 faced the problem of disability or
+disease. However, this situation is relatively better in cluster1and cluster2, where only 6% and 10% of the households face
+such a problem (Tables GandHof the appendix).
+6.2 Assets
+The majority the households in cluster0, cluster1, cluster2 andcluster3, own a house at 77.69%, 91.49%, 80% and 81.58%
+respectively (Table 10). However, Table 11shows that the
+conditions of the dwelling are substantially different in differ-
+ent clusters. The majority of the houses in cluster0 and clus-
+ter3 are partially cemented or brick or a mud house.Approximately 5% of the households in cluster0 are living
+in a temporary shelter, 25% in partially cemented or bricked
+and 42% in mud house (Table 11). The situation is even more
+striking in cluster3, where 21% households are residing in
+partially cemented house, 50% in mud houses and approxi-
+mately 3% in a temporary shelter (Table 11). Cluster1 and
+cluster2 have relatively better positions with 96% and 80%of households living in completely cemented houses(Table 11). The number of rooms of each house in each cluster
+also vary as cluster1 and cluster3 have 80% and 50% respec-tively of the houses that have either one or two rooms(Table 12). However, approximately 81% of houses in clus-
+ter1 have either 3,4 5 or 6 rooms (Table 12). Similarly, ap-
+proximately 87% of households in cluster2 have either 2, 3 or4 rooms (Table 12). From the details mentioned above, it is
+Table 7 Annual Household Income
+Average of Annual
+income cluster0100,000 –150,000
+PKR600–900 US dollar
+per year approximately68–103 US dollar
+per person per year approximately18–28 cents per person
+per day approximately
+Average of Annual
+income cluster11.3 million PKR 8000 US dollar per year
+approximately879 US dollar person per year
+approximately2.4 US dollar per person per day
+approximately
+Average of Annual
+income cluster2500,000 –550,000
+PKR3050–3350 US dollar per year
+approximately440–480US dollar person per
+year approximately1.2–1.3 US dollar per person per
+day approximately
+Average of Annual
+income cluster3150,000 –200,000
+PKR900–1200 US dollar per year
+approximately54–72 US dollar person per year
+approximately14–19 cents per person per day
+approximatelyTable 6 Average Household Size
+Averagehousehold
+size Cluster0Average
+household
+size Cluster1Average
+household
+size Cluster2Average
+household
+size Cluster3
+Adult Male 2.6 3.7 2.52 4.57
+Adult female 2.1 2.8 1.95 3.84
+Children male 1.9 1.2 1.38 4.26
+Children female 2 1.4 1.11 3.71
+Household size –Total 8.7 9.1 7 16.44165 Mobile Netw Appl (2021) 26:159–173
+clear that the density of people in a house is highest in cluster3
+with 16 people living in 2 rooms approximately, followed bycluster1 where 9 people are living in 2 rooms approximately,
+followed by cluster2 where 7 people are living in 3 rooms, and
+l e a s ti nc l u s t e r 2w h e r e9p e o p l ea r el i v i n gi n5r o o m s(Table 13). The details of the agricultural land, livestock held
+and purpose of keeping livestock is given in Tables J,KandL
+of the appendix. In terms of holding bank accounts cluster0and cluster3 have approximately 90% of the households that
+never had a bank account. Cluster1 and cluster2 have 85% and
+65% of the households respectively that have access or areholding a bank account (Table 14). This shows that the ma-
+jority of the households in cluster zero and three do not haveaccess to formal credit, whereas, cluster1 and cluster2 have themajority of the households that have access to the formal
+credit.
+6.3 Risks and shocks
+Table 15shows the percentage of households that have ever
+faced any risk or shock in their life course. It can be observed
+that almost 97% of the household members in cluster0 and
+100% of the households in cluster3 have experienced a risk or
+shock in their life course. However, the case is less prominentin cluster1 and cluster2 with 68% and 75% of the households
+having suffered any risk or shock in their life course
+(Table 15). The most common shocks that are faced by the
+households in cluster0 is illness, disability, death of an adult
+family member resulting in loss of income, infant mortality
+and unemployment. Some households did face natural disas-ters, loss of job/business and migration because of conflict
+(Tables MandM1of the appendix). The incidence of unem-
+ployment amid these shocks is highest with over 70% of the
+households have either 1, 2 or 3 members faced unemploy-
+ment (Tables MandM1of the appendix). There is also the
+prevalence of disease such as polio, hepatitis and TB in clus-ter0 (Tables MandM1of the appendix). The households in
+cluster3 also faced shocks such as illness, disability, death of a
+family member resulting in loss of income, infant mortality,
+unemployment and disease such as Hepatitis, Polio and TB
+(Tables PandP1of the appendix). In addition, almost 42% of
+the households in cluster3 lost their job or business because of
+conflict in their area, 48% of the households migrated from
+their houses because of conflict and almost 48% faced naturaldisasters such as floods and earthquakes, which has resulted int h el o s so fp r o p e r t y( T a b l e s PandP1of the appendix). The
+incidence of these shocks is relatively less in cluster1 and 2
+(Tables N,N1,OandO1of the appendix). The most common
+shock faced by households in cluster1 is marriage
+8with 42%
+of households needed assistance to face this shock. In cluster2almost 30% of the households faced unemployment and mar-
+riage (Tables N,N1,OandO1of the appendix).
+In terms of the means available for the households to bear
+the shocks, the households in cluster1 and cluster3 mainly relyon help from the community, informal credit loan taken fromfriends or the community, and in some cases, help was given
+from the extended family (Table 16). Only 3% of the house-
+holds in cluster0 and 5% of the households in cluster3 re-
+ceived some sort of help from the government to bear the
+shocks (Table 16). Only 3% households in cluster0 and 5%
+in cluster1 did not require any assistance to bear the shock
+(Table 16). 1.5% of the households in cluster1 received some
+sort of assistance from local and international NGOs, whereas,5% of the households in cluster three received support frominternational NGOs only (Table 16). 80% and 60% of the
+households of cluster1 and cluster2 respectively were in noneed of any assistance to bear the shock faced by them.
+However, reliance on the informal support mechanisms is also
+present in cluster1 and cluster2. 12% of the households incluster1 and 6% in cluster2 relied on informal mechanism
+called “committee ”
+9to bear the shocks (Table 16).
+6.4 Formal social protection received by the
+households through various sources
+Table 17shows the various kinds of formal social protection
+mechanisms that are currently operating in Pakistan along
+with the percentage of surveyed households that are receivingbenefits from them. Only 28% of the households in cluster0
+and 31% of the household in cluster3 are receiving the
+8During the survey, it revealed that in order to fulfill the expenses of marriage
+some households took loans and some had to use their savings, therefore
+marriage is considered as a shock.
+9Insurance provided in shape of rotating savings and credit associations where
+every member contributes towards this fund and get the cash in time of need.Table 8 Occupation and
+Employment - (%age) Employed Unemployed
+Employment status of the head of household cluster0 85.13% 14.87%
+Employment status of the head of household cluster1 100% 0
+Employment status of the head of household cluster2 97.89% 2.11%
+Employment status of the head of household cluster3 84.21% 15.79%166 Mobile Netw Appl (2021) 26:159–173
+Table 9 Occupation of the head of the household –(%age)
+Occupation - head of
+household (Numberof householdsFormalsectorgovernmentjobArmedForcesFormalsectorprivatejobInformalsector ownsmallbusinessInformal sector work
+for other (includesdaily wages labour)Informal
+sector ownlandagricultureInformal sectorwork on otherland (tenant)Unemployed Child
+labourRetiredgovernmentservantFormalprivatesectorbusinessWorkingoverseas(labour)FormalbusinessGrandtotal
+cluster0 1.79% 1.28% 5.13% 21.28% 34.62% 12.05% 4.87% 15.64% 1.79% 1.03% 0.26% 0.26% 0 100.00%
+cluster1 42.55% 2.13% 12.77% 14.89% 2. 13% 2.13% 0 0 2.13% 0 0 4.26% 17.02% 100%
+cluster2 29.47% 4.21% 10.53% 18.95% 14.74% 9.47% 2.11% 2.11% – 5.26% – 2.11% 1.05% 100%
+cluster3 7.89% – 7.89% 15.79% 18.42% 26.32% 5.26% 10.53% 5.26% –– 2.63% ––167 Mobile Netw Appl (2021) 26:159–173
+benefits of BISP which is the largest social protection pro-
+gramme in Pakistan. However, coverage of BISP in cluster1
+is 0% and in cluster2 is only 4.21% (Table 17). The coverage
+of another social assistance programme: zakat and bait-ul-mal
+scheme, is less than 3% in every cluster (Table 17). The cov-
+erage of other social protection programmes is also relativelylow in all other clusters. For example, coverage of privatesector pension schemes, youth loan, public lunger and
+panagah (free food and shelter programme), in all the four
+clusters is almost 0% (Table 17). Only 3% of the households
+in cluster0, 5% in cluster3, 15% in cluster1 and 10% in clus-
+ter2 are receiving the benefits of public pension scheme,
+which indicates the presence of more formal sector employ-ment in cluster1 and cluster2 (Table 17). The coverage of
+labour markets measures: rural and national support pro-gramme, is almost non-existent in all the four clusters(Table 17). Coverage of sehat card; a health insurance pro-
+gramme is 15% in cluster0, 23% in cluster3, 2% in cluster1a n d8 %i nc l u s t e r 2( T a b l e 17) .T h ec o v e r a g eo ff r e eu n i v e r s a l
+public education provided through public schools is 85% and92% in cluster0 and cluster3 respectively. In cluster3, only28% percent of the households received public education for
+10 years and above, 39% of the households received public
+education only for five to 10 years and the remaining house-holds receive less than five years or no education (Table Qof
+the appendix). Similarly, in cluster0 only 25% of the house-holds received public education for 10 years and above, whilethe remaining households receive for 10 years and below
+(Table Q2of the appendix). In cluster2, 77% of the population
+received public education for over 10 years and above and anumber of households are sending their children to the private
+schools as well (Table Q1of the appendix). In cluster1, 49%
+of the households have received public education for 10 yearsand above, however, a substantial number of households dosend their children to private schools as well (Table Q3of the
+appendix). The coverage of universal health provided throughgovernment hospitals and dispensaries is relatively better inall the four clusters with 94% in cluster0, 89% in cluster3,
+55% in cluster1 and 88% in cluster2 (Table 17). The relatively
+low utilization of government health facilities in cluster1 in-
+dicates that households opt for private hospitals when they
+have the resources. Further details about the duration for
+which households are receiving the benefits of social protec-tion programmes are provided in Tables Q,Q1,Q2andQ3of
+the appendix.
+6.5 Informal social protection received by the
+households through various sources
+A majority of the surveyed households are receiving informal
+assistance through sources such as charity and zakat,10extend-
+ed family and friends, help from employer and landlord, help
+through remittances and assistance from national and interna-
+tional NGOs. Table 18shows that 72% of the households in
+cluster0 and 55% in cluster3 are receiving help from their
+family friends and community in shape of charity and zakat.
+Support from landlord in all the clusters is almost non-existent
+and a very little support is received from local and internation-al NGOs (Table 18). Assistance received in shape of remit-
+tances is more common in cluster1 and cluster2 with almost12% of households receive such assistance. Approximately,3% households in cluster0 and cluster3 receive assistance
+10Zakat is one of the five pillars of Islam and is mandatory on every
+Muslim who is financially stable. According to Islamic teachings, zakat
+is paid @2.5% of the wealth to the poor and needy Muslims as an obliga-tion. It is applicable on every Muslim who owns 613.35 g of silver, or87.49 g of gold or who owns one or more assets liable, equal in value to613.35 g of silver or 87.49 g of gold. Zakat is given to Muslims: who arepoor and not have any income source etc.Table 10 Dwelling
+Live in a Rented
+accommodationOwn ahouseLiving on someone elseland in a temporary shelterLiving on someone ’s
+property without rentGovernmentaccommodation
+Number of households Cluster0 8.21% 77.69% 4.87% 8.97% 0.26%
+Number of households Cluster1 4.26% 91.49% 0 2.13% 2.13%
+Number of households Cluster2 11.58% 80.00% 0 4.21% 4.21%
+Number of households Cluster3 2.63% 81.58% 7.89% 7.89%
+Table 11 Condition of house
+Completelycemented
+and brickedPartially
+cemented
+or brickedMud
+houseTemporaryshelter
+Cluster0 28.21% 24.87% 42.31% 4.62%
+Cluster1 95.74% 2.13% 2.13% 0Cluster2 80.00% 15.79% 4.21% 0Cluster3 26.32% 21.05% 50.00% 2.63%168 Mobile Netw Appl (2021) 26:159–173
+from remittances (Table 18). Assistance received from local
+and international NGOs is non-existent in cluster1and clus-
+ter2, however, their marginal coverage can be seen in cluster0
+and cluster3 (Table 18). Support from employer is present in
+cluster0 and cluster3 with 7% and 16% respectively and al-most non-existent in cluster1 and cluster2 with 0 and 2%
+respectively. The duration of the informal social protectionreceived by these households through these informal sources
+is given in Tables R,R1,R2andR3of the appendix.
+6.6 Madrassa benefits
+It is important to see the kind of benefits which the house-holds are receiving from the religious institutions
+(madrassas) because the surveyed households were ran-domly selected from madrassa records. Table 19shows
+that majority of the households do send their children tomadrassas. 48% household’ sc h i l d r e ni nc l u s t e r 0 ,5 5 %i n
+cluster3, 47% in cluster2 and only 27% in cluster1 are
+receiving boarding facili ties from the madrassas
+(Table 19). Tables S,S1,S2andS3of the appendix shows
+the details of the kinds of benefits received by householdsfrom madrassas. A range of benefits such as free food,
+clothing, accommodation, sti pend, free health treatment,
+religious and public-school education, assistance during
+festive seasons and technical training is given to the chil-
+dren of households that are going to madrassas. As manyas eight members of a household are receiving these ben-
+efits, for instance 0.5% of the households in cluster0 are
+receiving free food from madrassas (Table Sof the
+appendix). It is also evident that households in cluster0
+are receiving highest percentage of madrassa benefits,
+followed by cluster3, cluster2 and cluster1(Tables S,S1,
+S2andS3).7 Conclusion and implications for future
+research
+We have presented a novel methodology of exploring a data
+set by combining UML K-means clustering approach with
+descriptive statistics for the purpose of identifying the differ-
+ences between areas of Pakistan and better target assistance tothe population within a country that are in urgent need of
+government support through various forms of social protec-
+tion programmes in the presence of data constraints. We haveutilised UML K-means clustering technique for exploring a
+survey data of 570 households recorded against 88 attributes
+(variables) and compared it with UML DBSCAN forobtaining the optimal results. We used metric of silhouette
+distance to measure inter-cluster distances and obtained best
+results by using K means clustering: four clusters were formedleaving no outliers with the maximum silhouette distance of
+0.4406300642801672 [ 37–39]( T a b l e s 1and2). The advan-
+tage of using UML K-means clustering technique is that no
+labels are assigned to the instances for forming the clusters
+which reduces human bias in the formation of clusters. The
+results of four clusters formed: cluster0, cluster1, cluster2 andcluster3, were then explored further by using descriptive sta-
+tistics to identify the common patterns and the insecurities
+faced by households in each cluster.
+We formed summary tables of each cluster for almost every
+attribute against a given instance. These attributes are groupedinto household characteristics, assets held by households ineach cluster, risks and shocks faced by households in each
+cluster, formal social protection received by households in
+each cluster, informal assistance received by households ineach cluster and benefits received by households throughTable 12 Number of rooms
+No room 1 Room 2 Rooms 3 Rooms 4 Rooms 5 Rooms 6 Rooms 7 Rooms 8 Rooms 9 rooms 10 Rooms 12 Rooms
+Cluster0 5.13% 20.26% 58.46% 8.21% 5.13% 2.31% 0.51% ––– – –
+Cluster1 –– – 21.28% 25.53% 19.15% 17.02% 6.38% 6.38% – 2.13% 2.13%
+Cluster2 – 5.26% 40.00% 33.68% 14.74% 4.21% 2.11% ––– – –
+Cluster3 2.63% 5.26% 44.74% 36.84% 5.26% – 2.63% 2.63% –– – –
+Table 14 Bank Account
+No response Yes (Any member
+of household
+have bank account)No member
+of household
+has bank account
+Cluster0 1.03% 9.49% 89.49%
+Cluster1 – 85.11% 14.89%
+Cluster2 – 65.26% 34.74%
+Cluster3 – 10.53% 89.47%Table 13 Density
+Cluster0 Cluster1 Cluster2 Cluster3
+1.9 rooms/8.7
+persons5 rooms /9.1
+persons2.7 rooms /7
+persons2.60 rooms /16.44
+persons169 Mobile Netw Appl (2021) 26:159–173
+religious institutions. We found that in cluster0 and cluster3,
+majority of the households are residing in rural areas, where-as in cluster1 and cluster3 majority of the households belong
+to urban areas (Tables 3,4and5and Tables BandCof the
+appendix). The average income per household member per
+day is least in cluster3 followed by cluster0, cluster1 and is
+highest in cluster2. This indicates that households in cluster0
+and cluster1 are living in extreme poverty and are in need ofmore support than households in cluster1 and cluster2
+(Table 7). Unemployment, informal employment, disability
+and disease is more prominent in cluster3 and cluster0.
+However, the situation is relatively better in cluster1 and
+cluster2, which have less unemployment, more formal sector
+employment and less prevalence of disease and disability(least in cluster2) (Table 9).
+A majority of the households in cluster0 and cluster3 are
+living in abysmal conditions which includes poor conditionof houses and high living density within a house; worst in
+cluster3 (Table 11). The living conditions of the households
+of cluster1 and cluster2 are relatively better (Table 13).
+Majority of the households in cluster0 and cluster3 do nothave access to formal credit, whereas this condition is rela-
+tively better in cluster1 and cluster2 (Table 14). Households
+of cluster3 faced maximum number shocks followed by
+cluster0, cluster1 and cluster2 (Tables PandP1,N,N1,O
+andO1of the appendix). In terms of means available to face
+the shocks, households of cluster3 and cluster0 mainly relyon informal mechanisms and in some cases did not receive
+any support from any source to bear the shock (Table 16).
+Whereas, majority of the households of cluster1 and cluster2
+had either savings, receiving remittances or have devised
+informal mechanisms to counter the effects of the shocksfaced by them (Tables 17,18and19).
+The analysis stipulates that households in cluster3 face
+severe insecurities followed by cluster0. Both the clustershave households belonging to rural areas and common dis-
+tricts are Bajor, Upper Dir, Bharkhan, DG Khan. It can there-
+fore be concluded that the out of the 14 cities surveyed, the
+rural areas of these four districts require urgent social protec-
+tion interventions in shape of cash transfers to supplementtheir income, skill training programmes, which can improveTable 15 Risks and Shocks
+Households that
+have ever facedany shockHouseholds thatnever facedany shock
+Cluster0 97.69% 2.31%
+Cluster1 68.09% 31.91%
+Cluster2 75.79% 24.21%
+Cluster3 100.00% 0%
+Table 16 Means to face the shock used by the households
+No need of
+assistanceGovernmenthelpSellingof
+assetsHelp from
+CommunityInformal credit-(Loan
+fromcommunity,friends etc.)Committee
+(Informal
+Insurance –people
+in acommunity join
+together to
+credit fund)Did not
+receive
+a n yh e l pf r o many source tobear the
+shockFormal Loanfrom BankHelp form family(extended family)Savings -ownHelp fromNGOs localHelp formNGOs
+international
+Cluster0 3.85% 2.31% 3.33% 22.31% 23.59% 8.46% 27.44% 0.26% 5.38% 1.54% 0.77% 0.77%
+Cluster1 80.85% –– – 4.26% 12.77% –– – 2.13% ––
+Cluster2 60.00% – 5.26% 3.16% 14.74% 5.26% 4.21% – 7.37% –– –
+Cluster3 5.26% 5.26% 7.89% 26.32% 5.26% 42.11% 2.63% 5.26%170 Mobile Netw Appl (2021) 26:159–173
+Table 17 Formal social protection received by the households through various sources
+Public
+programmes of
+Zakat/Bait-ul-mal(SocialAssistance)BISP Public lunger
+and panagah(free food andshelterprogramme)Sehat Card
+(SocialInsurance)Retirement
+pension –public
+sectorRetirementpension –
+Private sector
+(Social insur-ance, Labour
+market mea-
+sure)Rural and
+national supportprogrammesFree technical
+education from
+governmentYouth
+loanFree Public
+educationFree healthtreatment from
+governmenthospital ordispensary
+Yes No Yes No Yes No Yes No Yes No Yes No Yes No Yes No Yes No Yes No Yes No
+Cluster0 2.05% 97. 95% 28.21% 71.79% – 100% 15.13% 84.62% 3.33% 96.67% – 100% 0.26% 99.74% 1.28% 98.72% 0 100% 85.90% 14.10% 94.62% 5.13%
+Cluster1 2.13% 97.87% 0 100% – 100% 2.13% 97.87% 14.89% 85.11% – 100% – 100% – 100% – 100% 63.83% 36.17% 55.32% 44.68%
+Cluster2 1.05% 98. 95% 4.21% 95.79% – 100% 8.42% 91.58% 10.53% 89.47% – 100% 1.05% 98.95% 4.21% 95.79% – 100% 89.47% 10.53% 88.42% 11.58%
+Cluster3 2.63% 97. 37% 31.58% 68.42% – 100% 23.68% 76.32% 5.26% 94.74% – 100% – 100% – 100% – 100% 92.11% 7.89% 89.47% 10.53%
+Table 18 Informal social protection received by the households through various sources
+Informal Social assistance Informal
+assistance,Informal insuranceInformal assistance,
+Informal insurance,
+Labour marketmeasureInformal assistance,
+Informal insurance,
+Labour marketmeasureInformal assistance,
+Informal insurance,
+Labour marketmeasure(Informal assistance,
+Informal insurance,
+Labour marketmeasure
+Assistance - family, friends or community,
+ZAKAT and charityLandlord Remittances Local NGO s /organisations such as Edhi,
+Akhuwat etc.International NGOs such as
+USAIDEmployer
+Yes No Yes No Yes No Yes No Yes No Yes No
+Cluster0 72.05% 27.95% 0.51% 99.49% 3.59% 96. 41% 2.56% 97.44% 2.31% 97.69% 6.67% 93.33%
+Cluster1 4.26% 95.74% 0 100% 12.77% 87.23% 0 100% 0 100% 0 100%
+Cluster2 29.47% 70.53% 0 100% 12.63% 87.37% 3.16% 96.84% 0 100% 3.16% 96.84%
+Cluster3 55.26% 44.74% 0 100.00% 2.63% 97. 37% 5.26% 94.74% 2.63% 97.37% 15.79% 84.21%171 Mobile Netw Appl (2021) 26:159–173
+their technical skills that would be helpful for employment
+generation and micro credit schemes for increasing access to
+formal credit etc. In addition, contributory insurance schemes
+can be introduced in urban areas of cluster1 and cluster2 as thehouseholds in these clusters are already using such mecha-
+nisms informally to support themselves in times of need.
+Since, the purpose of this paper is not to provide any concreterecommendations about the nature of social protection inter-
+ventions required for each cluster, therefore this aspect pre-
+sents an avenue for future research as to what kind of socialprotection interventions best suit each cluster. Furthermore,
+the causes of these insecurities within each cluster can be
+explored in future research.
+Supplementary Information The online version contains supplementary
+material available at https://doi.org/10.1007/s11036-020-01696-z .
+Acknowledgments The authors would like to thank Mr. Sohail Sarwar
+for their valuable contribution in providing technical support for the suc-
+cessful completion of this paper.
+References
+1. Freeman C, Louçâ F (2001) As time goes by: from the industrial
+revolutions to the information revolution. Oxford University Press,New York
+2. Buchel O (2015) Big data: a revolution that will transform how we
+live, work, and think. J Inf Ethics 24(1):132
+3. Patty JW, Penn EM (2015) Analyzing big data: social choice and
+measurement. PS: Polit Sci Polit 48(1):95 –101
+4. Grimmer J (2015) We are all social scientists now: how big data,
+machine learning, and causal inference work together. PS: Polit SciPolit 48(1):80 –83
+5. Thierer AD, Castillo O ’Sullivan A, Russell R (2017) Artificial in-
+telligence and public policy. George Mason University, MercatusCenter
+6. Naudé W, Dimitri N (2019) The race for an artificial general intel-
+ligence: implications for public policy. AI & Soc:1 –13
+7. Ballestar MT, Doncel LM, Sainz J, Ortigosa-Blanch A (2019) A
+novel machine learning approach for evaluation of public policies:
+an application in relation to the performance of university re-
+searchers. Technol Forecast Soc Chang 149:119756
+8. Athey S (2017) Beyond prediction: using big data for policy prob-
+lems. Sci (New York, N.Y.) 355:483 –485
+9. Kemshall H (2002) Risk, socia l policy and welfare. Open
+University Press, Buckingham10. Kangas O, Palme J (2009) Making social policy work for economic
+development: the Nordic experience: making social policy work.Int J Soc Welf 18:S62 –S72
+11. Gough I, Wood GD (2004) Insecurity and welfare regimes in Asia,
+Africa, and Latin America: social policy in development contexts.Cambridge University Press, Cambridge
+12. Mumtaz Z, Whiteford P (2017) Social safety nets in the develop-
+ment of a welfare system in Pakistan: an analysis of the Benazirincome support Programme. Asia Pac J Public Adm 39(1):16 –38
+13. Hindman H (2015) Building better models: prediction, replication,
+and machine learning in the social sciences. Ann Am Acad Pol SocSci 659(1):48 –62
+14. Andini M et al (2018) Targeting with machine learning: an
+application to a tax rebate program in Italy. J Econ BehavOrgan 156:86 –102
+15. Kleinberg J, Ludwig J, Mullainathan S, Obermeyer Z (2015)
+Prediction policy problems. Am Econ Rev 105(5):491 –495
+16. Athey S, Imbens GW (2017) The state of applied econometrics:
+causality and policy evaluation. J Econ Perspect 31(2):3 –32
+17. Burscher B, Vliegenthart R, De Vreese CH (2015) Using
+Supervised Machine Learning to Code Policy Issues: CanClassifiers Generalize across Contexts? Ann Am Acad Pol Soc
+Sci 659(1):122 –131
+18. Kasy M (2018) Optimal taxation and insurance using machine
+learning —sufficient statistics and beyond. J Public Econ 167:
+205–219
+19. Chalfin A, Danieli O, Hillis A, Jelveh Z, Luca M, Ludwig J,
+Mullainathan S (2016) Productivity and selection of human capital
+with machine learning. Am Econ Rev 106(5):124 –127
+20. Ashrafian H, Darzi A (2018) Transforming health policy through
+machine learning. PLoS Med 15(11):1002692
+21. Brady ES et al (2017) Machine-learning algorithms to code
+public health spending accounts. Public Health Rep (1974)132(3):350– 356
+22. Pan I, Nolan LB, Brown RR, Khan R, van der Boor P, Harris DG,
+Ghani R (2017) Machine learning for social services: a study ofprenatal case Management in Illinois. Am J Public Health 107(6):938–944
+23. Benites-Lazaro LL, Giatti L, Giarolla A (2018) Topic modelling
+method for analyzing social actor discourses on climate change,energy and food security. Energy Res Soc Sci 45:318 –330
+24. Hino M, Benami E, Brooks N (2018) Machine learning for envi-
+ronmental monitoring. Nat Sustain 1(10):583 –588
+25. Boran A (2012) Poverty: malaise of development. University of
+Chester Press, Chester
+26. Aspalter C, Pribadi KT (2017) Development and social policy: the
+win-win strategies of developmental social policy. In: London;New
+York. Routledge, Taylor and Francis Group
+27.
+Barrientos A (2013) Social assistance in developing countries.Cambridge University Press, Cambridge
+28. World Bank (2018) The State of Social Safety Nets 2018. World
+Bank, Washington, DC
+29. Abu Sharkh M, Gough I (2010) Global welfare regimes: a cluster
+analysis. Glob Soc Policy 10(1):27 –58
+30. Monchuk V (2013) Reducing poverty and investing in people: the
+new role of safety nets in Africa. The World Bank, Washington, DC
+31. Pritchard B (2014) Feeding India: livelihoods, entitlements and
+capabilities. Routledge, New York and Oxfordshire
+32. Hilbert M (2016) Big data for development: a review of promises
+and challenges. Dev Policy Rev 34(1):135 –174
+33. Rodriguez MZ et al (2019) Clustering algorithms: a comparative
+approach. J PLOS ONE 14(1). https://doi.org/10.1371/journal.
+pone.0210236
+34. Sze-To A, Wong AK (2018) Discovering patterns from sequences
+using pattern-directed aligned pattern clustering. IEEE TransNanobioscience 17(3):209 –218Table 19 Day Scholar or Boarder
+Day Scholar Boarder
+Day Scholar or boarder –Households Cluster0 51.28% 48.72%
+Day Scholar or boarder –Households Cluster1 72.34% 27.66%
+Day Scholar or boarder –Households Cluster2 52.63% 47.37%172 Mobile Netw Appl (2021) 26:159–173
+35. Xu D, Tian Y (2015) A comprehensive survey of clustering algo-
+rithms. Ann Data Sci 2(2):165 –193
+36. Ester M, Kriegel HP, Sander J, Xu X (1996) A density-based algo-
+rithm for discovering clusters in large spatial databases with noise.
+In: Kdd, vol 96, no 34. AAAI Press, Portland, pp 226 –231
+37. Rousseeuw PJ (1987) Silhouettes: a graphical aid to the interpreta-
+tion and validation of cluster analysis. J Comput Appl Math 20:53 –
+65
+38. Lovmar L, Ahlford A, Jonsson M, Syvänen AC (2005) Silhouette
+scores for assessment of SNP genotype clusters. BMC Genomics
+6(1):35
+39. Kodinariya TM, Makwana PR (2013) Review on determining num-
+ber of cluster in K-means clustering. Int J 1(6):90 –95
+40. UNDP (United Nations De velopment Programme) (2016)
+Multidimensional poverty in Pakistan, Islamabad: UNDP.
+Accessible at: http://www.pk.undp.org/content/pakistan/en/home/
+library/hiv_aids/Multidimensional-Poverty-in-Pakistan.html .
+Accessed 22 Apr 2020Publisher ’sn o t e Springer Nature remains neutral with regard to jurisdic-
+tional claims in published maps and institutional affiliations.
+Zahid Mumtaz is a PhD candidate at the Crawford School of Public
+Policy, Australian National University (ANU). He holds a maters ’degree
+in public policy and a master ’s degree in political science. He is the
+recipient of ANU university research scholarship and HDR fee merit
+scholarship for PhD. He has published in Asia pacific journal of public
+administration. He is a career civil servant and has held important port-folios in public sector.
+Peter Whiteford is a Professor in the Crawford School of Public Policy
+at The Australian National University, Canberra. Between 2008 and 2012
+he worked at the Social Policy Research Centre at the University of New
+South Wales (UNSW) in Sydney. He previously worked as a PrincipalAdministrator in the Directorate of Employment, Labour and SocialAffairs of the Organisation for Economic Co-operation and
+Development in Paris. He has published extensively on various aspects
+of the Australian and international systems of income support.173 Mobile Netw Appl (2021) 26:159–173
