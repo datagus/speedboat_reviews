@@ -38,12 +38,12 @@ def sort_words_to_rows(input_folder, output_folder):
 
 # ------------------------------------------------------------
 # run script with python output
-# input_file = '../data/raw_txt/py_filtered/'
-# output_file = '../data/sorted/alpha/py/'
+input_file = '../data/raw_txt/py_filtered/'
+output_file = '../data/sorted/alpha/py/'
 
 # ------------------------------------------------------------
 # run script with R output
-input_file = '../data/raw_txt/r_filtered/'
-output_file = '../data/sorted/alpha/r/'
+# input_file = '../data/raw_txt/r_filtered/'
+# output_file = '../data/sorted/alpha/r/'
 
 sort_words_to_rows(input_file, output_file)
