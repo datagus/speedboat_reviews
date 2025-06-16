@@ -1,53 +1,87 @@
-# PDF Processing Scripts
+# Python Scripts for Text Processing
 
-This directory contains scripts for processing PDF files through various stages of text extraction and analysis.
+This directory contains Python scripts for processing speedboat review texts, from PDF conversion to text processing and word sorting.
 
-## Setup
+## Scripts Overview
 
-1. Create a new virtual environment in this directory:
-```bash
-python -m venv venv
-```
+### 1. PDF to Text Conversion
+**File:** `pdf_to_txt.py`
+- Converts PDF files to text format
+- Uses PyPDF2 for PDF processing
+- Input: PDF files from `../data/raw_pdf/`
+- Output: Text files in `../data/raw_txt/`
 
-2. Activate the virtual environment:
-```bash
-source venv/bin/activate
-```
+### 2. Text Processing
+**File:** `process_txt_nltk.py`
+- Processes text files using NLTK
+- Features:
+  - Tokenization
+  - Part-of-speech tagging
+  - Named entity recognition
+  - Lemmatization
+  - Stopword removal
+  - Word validation using WordNet
+- Input: Text files from `../data/raw_txt/`
+- Output: Processed text files in `../data/raw_txt/py_filtered/`
 
-3. Install dependencies:
+### 3. Word Sorting
+**File:** `sort_words_alpha.py`
+- Sorts words alphabetically
+- Input: Processed text files
+- Output: Sorted files in `../data/sorted/`
+
+**File:** `sort_words_nalpha.py`
+- Sorts words non-alphabetically
+- Input: Processed text files
+- Output: Sorted files in `../data/sorted/`
+
+## Requirements
+
+Install required packages using:
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Download required NLTK data:
-```python
-python -c "import nltk; nltk.download('punkt'); nltk.download('averaged_perceptron_tagger'); nltk.download('stopwords'); nltk.download('maxent_ne_chunker'); nltk.download('words'); nltk.download('wordnet')"
-```
-
-## Scripts in this Directory
-
-1. `pdf_to_txt.py`: Converts PDF files to text files
-   - Input: PDF files from `../data/raw/`
-   - Output: Text files to `../data/processed/pdf_to_txt/`
-
-2. `process_txt_nltk.py`: Processes text files using NLTK
-   - Input: Text files from `../data/processed/pdf_to_txt/`
-   - Output: Filtered text to `../data/processed/pdf_to_txt/nltk_filtered/`
-
-3. `sort_words_alpha.py`: Sorts words alphabetically
-   - Input: Filtered text files from `../data/processed/pdf_to_txt/nltk_filtered/`
-   - Output: Alphabetically sorted words to the same directory
-
-4. `sort_words_nalpha.py`: Writes words to rows without sorting
-   - Input: Filtered text files from `../data/processed/pdf_to_txt/nltk_filtered/`
-   - Output: Words in rows to the same directory
+Required packages:
+- PyPDF2 >= 3.0.0
+- tqdm >= 4.65.0
+- nltk >= 3.8.1
 
 ## Usage
 
-Run the scripts in this order:
+1. **Convert PDFs to Text**
+```bash
+python pdf_to_txt.py
+```
 
-1. First, run `pdf_to_txt.py` to convert PDFs to text
-2. Then, run `process_txt_nltk.py` to process the text files
-3. Finally, run either `sort_words_alpha.py` or `sort_words_nalpha.py` depending on your needs
+2. **Process Text Files**
+```bash
+python process_txt_nltk.py
+```
 
-Note: Make sure the input and output directories exist before running the scripts. 
+3. **Sort Words**
+```bash
+# For alphabetical sorting
+python sort_words_alpha.py
+
+# For non-alphabetical sorting
+python sort_words_nalpha.py
+```
+
+## Processing Pipeline
+
+1. PDF files are first converted to text format
+2. Text files are processed using NLTK:
+   - Words are tokenized and tagged
+   - Named entities are identified and removed
+   - Words are lemmatized
+   - Stopwords and invalid words are filtered out
+3. Processed text is sorted according to specified criteria
+
+## Notes
+
+- All scripts use relative paths, so they should be run from this directory
+- The scripts create necessary output directories if they don't exist
+- Progress bars are shown for long-running operations
+- Error handling is implemented for file operations
+- Output files are named with appropriate suffixes to indicate processing stage 
