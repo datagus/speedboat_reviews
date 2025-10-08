@@ -1,10 +1,51 @@
 import os
+import io
 import glob
-import argparse
+import zipfile
 
 import streamlit as st
 
 from pdf_text_extraction import process_file
+
+
+def csv_to_list(s: str):
+    return [t.strip() for t in s.split(",") if t.strip()] if s else []
+
+
+@st.cache_data(show_spinner="Processing PDF…")
+def process_pdf(file_bytes: bytes,
+                filename: str,
+                lemmatize: bool,
+                filter_tokens_csv: str,
+                valid_tokens_csv: str,
+                valid_tags_csv: str) -> str:
+    """
+    Calls the process_file script.
+    Wrapping this in a function is necessary, because a click on the download buttons
+    triggers a rerun and therefore reexecution of the whole script.
+    By caching the output of this function that does not matter.
+    """
+    temp_file_path = f"./temp_{os.path.basename(filename)}"
+
+    try:
+        # Save the uploaded file to a temporary location for processing
+        with open(temp_file_path, "wb") as f:
+            f.write(file_bytes)
+
+        tokens = process_file(
+            temp_file_path,
+            # the order of sets are not fixed, hence use list for caching
+            additionalFilterTokens=set(csv_to_list(filter_tokens_csv)),
+            validTags=set(csv_to_list(valid_tags_csv)),
+            validTokens=set(csv_to_list(valid_tokens_csv)),
+            lemmatize=lemmatize,
+        )
+        return tokens
+    finally:
+        try:
+            os.remove(temp_file_path)
+        except OSError:
+            pass
 
 
 def main():
@@ -34,19 +75,12 @@ def main():
         help="Comma-separated list of NLTK POS tags to include (e.g., NN for nouns, JJ for adjectives, VB for verbs)."
     )
 
-    # Convert configuration input strings to sets
-    filter_tokens_set = set(filter_tokens.split(",")
-                            if filter_tokens else set())
-    valid_tokens_set = set(valid_tokens.split(",")
-                           if valid_tokens else set())
-    valid_tags_set = set(valid_tags.split(",")
-                         if valid_tags else set())
-
     # File upload (accepts multiple files)
     uploaded_files = st.file_uploader(
         "Upload PDF files",
         type=["pdf"],
-        accept_multiple_files=True
+        accept_multiple_files=True,
+        help="Select one or more PDF files to extract text from."
     )
 
     # remove any artifacts
@@ -56,33 +90,56 @@ def main():
             os.remove(a)
 
     if uploaded_files:
+        results = []
         for uploaded_file in uploaded_files:
             st.write(f"Processing file: {uploaded_file.name}")
-            # Save the uploaded file to a temporary location for processing
-            temp_file_path = f"./temp_{uploaded_file.name}"
-            with open(temp_file_path, "wb") as f:
-                f.write(uploaded_file.getbuffer())
 
-            # Process the file
-            tokens = process_file(
-                temp_file_path,
-                additionalFilterTokens=filter_tokens_set,
-                validTags=valid_tags_set,
-                validTokens=valid_tokens_set,
-                lemmatize=lemmatize
+            tokens = process_pdf(
+                uploaded_file.getvalue(),
+                filename=uploaded_file.name,
+                lemmatize=lemmatize,
+                filter_tokens_csv=filter_tokens,
+                valid_tokens_csv=valid_tokens,
+                valid_tags_csv=valid_tags,
             )
 
             output_text = ' '.join(tokens)
+            out_name = f"{uploaded_file.name}.txt"
+            # save for the download-all button
+            results.append((out_name, output_text))
 
             # Display the extracted text
             st.text_area(
-                f"Extracted Text from {uploaded_file.name} ({len(tokens)} tokens total)",
+                f"Extracted Text from {uploaded_file.name} ({len(tokens)} words total)",
                 value=output_text,
-                height=300
+                height=300,
+                key=f"ta_{uploaded_file.name}",
             )
 
-            # Clean up the temporary file
-            os.remove(temp_file_path)
+            # download button for the output text
+            st.download_button(
+                label=f"Download {out_name}",
+                data=output_text,
+                file_name=out_name,
+                mime="text/plain",
+                key=f"dl_{uploaded_file.name}"
+            )
+
+        st.markdown("---")
+        # collect all results in a compressed buffer for download
+        zip_buffer = io.BytesIO()
+        with zipfile.ZipFile(zip_buffer, "w", zipfile.ZIP_DEFLATED) as zf:
+            for fname, text in results:
+                zf.writestr(fname, text)
+        zip_buffer.seek(0)
+
+        st.download_button(
+            label="Download all",
+            data=zip_buffer,
+            file_name="extracted_texts.zip",
+            mime="application/zip",
+            help="Download all extracted texts as a ZIP archive."
+        )
 
 
 if __name__ == "__main__":
