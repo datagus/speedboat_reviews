@@ -12,11 +12,27 @@ def main():
 
     # Sidebar for configuration
     st.sidebar.header("Configuration")
-    lemmatize = st.sidebar.checkbox("Lemmatize", value=False)
+    lemmatize = st.sidebar.checkbox(
+        "Lemmatize",
+        value=False,
+        help="Reduce words to their base or dictionary form (e.g., 'running' → 'run').",
+    )
+
     filter_tokens = st.sidebar.text_input(
-        "Filter Tokens", value="et,al,etc,ie,ISSN,http,https")
-    valid_tokens = st.sidebar.text_input("Valid Tokens", value="")
-    valid_tags = st.sidebar.text_input("Valid Tags", value="NN,NNS,JJ")
+        "Filter Words",
+        value="et,al,etc,ie,ISSN,http,https",
+        help="Comma-separated list of tokens to exclude from the output.",
+    )
+    valid_tokens = st.sidebar.text_input(
+        "Valid Words",
+        value="",
+        help="Comma-separated list of tokens to explicitly include, everything else will be filtered out."
+    )
+    valid_tags = st.sidebar.text_input(
+        "Valid Tags",
+        value="NN,NNS,JJ",
+        help="Comma-separated list of NLTK POS tags to include (e.g., NN for nouns, JJ for adjectives, VB for verbs)."
+    )
 
     # Convert configuration input strings to sets
     filter_tokens_set = set(filter_tokens.split(",")
