@@ -1,10 +1,7 @@
-pip>=23.2
-nltk
-unstructured==0.10.30
+streamlit==1.24.1
+pip==22.0.3
+unstructured==0.8.4
 unstructured-inference==0.5.4
-unstructured-pytesseract
-pdfminer.six==20221105
-pypdf
-pdf2image
-opencv-python-headless
-streamlit
+pypandoc
+pyopenssl
+streamlit_extras
