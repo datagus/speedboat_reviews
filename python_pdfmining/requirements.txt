@@ -1,6 +1,6 @@
 pip>=23.2
 nltk
-unstructured
+unstructured==0.10.30
+pdfminer.six==20221105
 pypdf
 streamlit
-pdfminer
