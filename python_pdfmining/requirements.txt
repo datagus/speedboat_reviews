@@ -1,9 +1,10 @@
 pip>=23.2
 nltk
-unstructured==0.12.3
+unstructured==0.10.30
+unstructured-inference==0.5.4
+unstructured-pytesseract
 pdfminer.six==20221105
+pypdf
 pdf2image
 opencv-python-headless
-unstructured_pytesseract
-pypdf
 streamlit
