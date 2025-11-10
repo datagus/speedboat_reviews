@@ -3,4 +3,5 @@ nltk
 unstructured==0.10.30
 pdfminer.six==20221105
 pypdf
+pdf2image
 streamlit
