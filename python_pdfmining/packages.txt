@@ -1,0 +1,8 @@
+libgl1
+libmagic-dev
+poppler-utils
+tesseract-ocr
+tesseract-ocr-eng
+tesseract-ocr-por
+libreoffice
+pandoc
