@@ -1,5 +1,7 @@
-pip>=23.2
-nltk
-unstructured
-pypdf
-streamlit
+streamlit==1.24.1
+pip==22.0.3
+unstructured==0.8.4
+unstructured-inference==0.5.4
+pypandoc
+pyopenssl
+streamlit_extras
