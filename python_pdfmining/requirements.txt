@@ -1,6 +1,7 @@
 pip>=23.2
 nltk
 unstructured==0.10.30
+unstructured_inference
 pdfminer.six==20221105
 pypdf
 pdf2image
