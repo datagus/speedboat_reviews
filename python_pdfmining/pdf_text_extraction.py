@@ -19,9 +19,9 @@ def nltk_download(resource, path):
         nltk.download(resource)
 
 nltk_download("punkt", "tokenizers/punkt")
-nltk_download("punkt_tab", "tokenizers/punkt_tab")
+#nltk_download("punkt_tab", "tokenizers/punkt_tab")
 nltk_download("averaged_perceptron_tagger", "taggers/averaged_perceptron_tagger")
-nltk.download("averaged_perceptron_tagger_eng")
+#nltk.download("averaged_perceptron_tagger_eng")
 nltk_download("stopwords", "corpora/stopwords")
 nltk_download("maxent_ne_chunker", "chunkers/maxent_ne_chunker")
 nltk_download("words", "corpora/words")
