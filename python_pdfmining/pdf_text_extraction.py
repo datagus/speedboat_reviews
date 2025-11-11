@@ -42,7 +42,7 @@ def text_from_pdf(filepath: str, categories: tuple = ("NarrativeText")) -> List[
     """
     elements = partition_pdf(
         filename=filepath,  # mandatory
-        strategy="fast",    # mandatory to use ``hi_res`` strategy
+        strategy="auto",    # mandatory to use ``hi_res`` strategy
         # extract_images_in_pdf=True,   # mandatory to set as ``True``
         # extract_image_block_types=["Image", "Table"],   # optional
         # infer_table_structure = True
