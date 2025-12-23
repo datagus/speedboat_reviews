@@ -3,14 +3,16 @@ import sys
 import glob
 import argparse
 from typing import List
+from pathlib import Path
 
 from unstructured.partition.pdf import partition_pdf
 
 import nltk
-from nltk.tokenize import word_tokenize
-from nltk.corpus import stopwords, words, wordnet
-from nltk.stem import WordNetLemmatizer
 from nltk import pos_tag
+from nltk.tokenize import word_tokenize
+from nltk.stem import WordNetLemmatizer
+from nltk.corpus import stopwords, words, wordnet
+
 
 def nltk_download(resource, path):
     try:
@@ -18,15 +20,20 @@ def nltk_download(resource, path):
     except LookupError:
         nltk.download(resource)
 
-nltk_download("punkt", "tokenizers/punkt")
-#nltk_download("punkt_tab", "tokenizers/punkt_tab")
-nltk_download("averaged_perceptron_tagger", "taggers/averaged_perceptron_tagger")
-#nltk.download("averaged_perceptron_tagger_eng")
-nltk_download("stopwords", "corpora/stopwords")
-nltk_download("maxent_ne_chunker", "chunkers/maxent_ne_chunker")
-nltk_download("words", "corpora/words")
-nltk_download("wordnet", "corpora/wordnet")
-nltk_download("maxent_ne_chunker_tab", "chunkers/maxent_ne_chunker_tab")
+
+DATA = Path.home() / "nltk_data"
+
+for pkg in [
+    "punkt",
+    "punkt_tab",
+    "averaged_perceptron_tagger_eng",
+    "maxent_ne_chunker",
+    "maxent_ne_chunker_tab",
+    "words",
+    "stopwords",
+    "wordnet",
+]:
+    nltk.download(pkg, download_dir=str(DATA), quiet=True)
 
 
 def text_from_pdf(filepath: str, categories: tuple = ("NarrativeText")) -> List[str]:
@@ -66,9 +73,13 @@ def tag_tokens(tokens: str | list) -> List[tuple[str, str]]:
     return pos_tag(input)
 
 
-def lemmatize_tokens(tokens: list[str]) -> list[str]:
+def lemmatize_token(token: str, pos=None) -> str:
     lemmatizer = WordNetLemmatizer()
-    return [lemmatizer.lemmatize(w) for w in tokens]
+
+    if isinstance(pos, str) and pos.lower() in "nvars":
+        return lemmatizer.lemmatize(token, pos=pos.lower())
+    else:
+        return lemmatizer.lemmatize(token)
 
 
 def filter_tokens(tokens: list, additionalFilterTokens: tuple = ('et', 'al', 'etc', 'ie', 'ISSN', 'http', 'https'), validTags: tuple = ('NN', 'NNS', 'JJ'), validTokens: tuple = (), lemmatize: bool = False) -> list[str]:
@@ -96,7 +107,10 @@ def filter_tokens(tokens: list, additionalFilterTokens: tuple = ('et', 'al', 'et
         )
 
     if lemmatize:
-        taggedInput = [(lemmatize_tokens(t[0]), t[1]) for t in taggedInput]
+        taggedInput = [
+            (lemmatize_token(t[0], t[1]), t[1])
+            for t in taggedInput
+        ]
 
     filterWords = set()
 
@@ -143,7 +157,7 @@ def process_file(filepath: str, additionalFilterTokens: tuple = ('et', 'al', 'et
             validTokens=validTokens,
             lemmatize=lemmatize
         )
-        print(f"{len(tokensFiltered)} filtered tokens")
+        # print(f"{len(tokensFiltered)} filtered tokens")
         allTokens.extend(tokensFiltered)
 
     print(f"{len(allTokens)} tokens total")
@@ -152,22 +166,24 @@ def process_file(filepath: str, additionalFilterTokens: tuple = ('et', 'al', 'et
 
 
 def _parse_args():
-    parser = argparse.ArgumentParser(description="Extract text from a PDF file.")
+    parser = argparse.ArgumentParser(
+        description="Extract text from a PDF file."
+    )
     parser.add_argument(
-        "input_path", 
+        "input_path",
         help="Path to the input PDF file."
-        )
+    )
     parser.add_argument(
-        '-o', '--output-path', 
-        required=False, 
+        '-o', '--output-path',
+        required=False,
         help="Path to save the extracted text. If not provided, it will be stored alongside the input file with an added .txt suffix."
-        )
+    )
     parser.add_argument(
-        '-l', '--lemmatize', 
-        action='store_true', 
-        default=False, 
+        '-l', '--lemmatize',
+        action='store_true',
+        default=False,
         help="Whether to lemmatize the extracted tokens. Default is False."
-        )
+    )
     parser.add_argument(
         '-ft', '--filter-tokens',
         default="et,al,etc,ie,ISSN,http,https",
