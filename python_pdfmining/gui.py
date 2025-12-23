@@ -56,7 +56,7 @@ def main():
     lemmatize = st.sidebar.checkbox(
         "Lemmatize",
         value=False,
-        help="Reduce words to their base or dictionary form (e.g., 'running' → 'run').",
+        help="Reduce words to their base or dictionary form (e.g., 'wolves' → 'wolf').",
     )
 
     filter_tokens = st.sidebar.text_input(
@@ -91,8 +91,15 @@ def main():
 
     if uploaded_files:
         results = []
-        for uploaded_file in uploaded_files:
-            st.write(f"Processing file: {uploaded_file.name}")
+
+        total = len(uploaded_files)
+        status = st.empty()
+        progress = st.progress(0.0)
+        dl_top = st.container()
+
+        st.markdown("---")
+        for i, uploaded_file in enumerate(uploaded_files, start=1):
+            status.write(f"Processing file {i}/{total}: **{uploaded_file.name}**")
 
             tokens = process_pdf(
                 uploaded_file.getvalue(),
@@ -108,22 +115,27 @@ def main():
             # save for the download-all button
             results.append((out_name, output_text))
 
-            # Display the extracted text
-            st.text_area(
-                f"Extracted Text from {uploaded_file.name} ({len(tokens)} words total)",
-                value=output_text,
-                height=300,
-                key=f"ta_{uploaded_file.name}",
-            )
+            with st.expander(f"{uploaded_file.name} — {len(tokens)} words", expanded=False):
+                # Display the extracted text
+                st.text_area(
+                    f"Extracted Text from {uploaded_file.name} ({len(tokens)} words total)",
+                    value=output_text,
+                    height=300,
+                    key=f"ta_{uploaded_file.name}-{i}",
+                )
 
-            # download button for the output text
-            st.download_button(
-                label=f"Download {out_name}",
-                data=output_text,
-                file_name=out_name,
-                mime="text/plain",
-                key=f"dl_{uploaded_file.name}"
-            )
+                # download button for the output text
+                st.download_button(
+                    label=f"Download {out_name}",
+                    data=output_text,
+                    file_name=out_name,
+                    mime="text/plain",
+                    key=f"dl_{uploaded_file.name}-{i}"
+                )
+            progress.progress(i / total)
+
+        progress.progress(1.0)
+        status.write("Done.")
 
         st.markdown("---")
         # collect all results in a compressed buffer for download
@@ -133,12 +145,24 @@ def main():
                 zf.writestr(fname, text)
         zip_buffer.seek(0)
 
+        with dl_top:
+            # st.markdown("---")
+            st.download_button(
+                label="Download all",
+                data=zip_buffer,
+                file_name="extracted_texts.zip",
+                mime="application/zip",
+                help="Download all extracted texts as a ZIP archive.",
+                key="dl_all_top",
+            )
+
         st.download_button(
             label="Download all",
             data=zip_buffer,
             file_name="extracted_texts.zip",
             mime="application/zip",
-            help="Download all extracted texts as a ZIP archive."
+            help="Download all extracted texts as a ZIP archive.",
+            key="dl_all_bottom",
         )
 
 
