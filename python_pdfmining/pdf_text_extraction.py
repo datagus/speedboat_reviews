@@ -77,14 +77,14 @@ def lemmatize_token(token: str, pos=None) -> str:
     lemmatizer = WordNetLemmatizer()
 
     if isinstance(pos, str) and pos.lower() in "nvars":
-        return lemmatizer.lemmatize(token, pos=pos.lower())
+        return lemmatizer.lemmatize(token.lower(), pos=pos.lower())
     else:
-        return lemmatizer.lemmatize(token)
+        return lemmatizer.lemmatize(token.lower())
 
 
 def filter_tokens(tokens: list, additionalFilterTokens: tuple = ('et', 'al', 'etc', 'ie', 'ISSN', 'http', 'https'), validTags: tuple = ('NN', 'NNS', 'JJ'), validTokens: tuple = (), lemmatize: bool = False) -> list[str]:
     """
-    Filters the given tokens. 
+    Filters the given tokens.
     Inputs:
         additionalFilterTokens: Tuple containing additional stopwords to remove.
         validTags:              Set of tags to include. Any token with a tag not in validTags will be ignored. If empty set is passed, all is included.
