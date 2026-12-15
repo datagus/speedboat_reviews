@@ -1,8 +1,10 @@
 tesseract-ocr
+tesseract-ocr-eng
 tesseract-ocr-por
-libmagic-dev
 poppler-utils
+libmagic-dev
+libgl1
+libsm6
+libxext6
 libreoffice
 pandoc
-poppler-utils
-tesseract-ocr-eng
