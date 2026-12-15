@@ -1,17 +1,6 @@
-<<<<<<< HEAD
 streamlit>=1.40
 numpy>=2.0,<3
 nltk>=3.9
-unstructured>=0.16
+unstructured[pdf]>=0.16
 unstructured-inference>=0.8
 pypandoc
-=======
-streamlit==1.24.1
-pip==22.0.3
-unstructured==0.8.4
-unstructured-inference==0.5.4
-pypandoc
-pyopenssl
-streamlit_extras
-nltk==3.8.1
->>>>>>> 57a4f75475fd2b392a62c8c85bbcb78adcb8b91b

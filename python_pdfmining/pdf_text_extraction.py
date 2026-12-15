@@ -219,10 +219,9 @@ if __name__ == "__main__":
         if not outputpath:
             outputpath = inputpath + '.txt'
         if os.path.isdir(outputpath):
-            outputpath = outputpath + os.path.basename(inputpath) + '.txt'
+            outputpath = os.path.join(outputpath, os.path.basename(inputpath) + '.txt')
         result_tokens = process_file(
             inputpath,
-            outputpath,
             additionalFilterTokens=args.filter_tokens,
             validTags=args.valid_tags,
             validTokens=args.valid_tokens,
